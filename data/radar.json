@@ -1,11 +1,22 @@
 {
-  "generated_at": "2026-11-28T20:01:22.482535+00:00",
+  "generated_at": "2026-11-29T07:26:24.023514+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "子供の学習におけるAI活用に9割超の親が前向き、約7割が依存や情報の鵜呑みに不安を抱く〜イー・ラーニング研究所調べ",
+      "url": "https://www.kknews.co.jp/news/20261129o01",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-11-29T01:00:38+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
     {
       "title": "生成AIが授業の話し合いを支援する「協働学習ボード」を2027年度に提供へ〜スタディポケット",
       "url": "https://www.kknews.co.jp/news/20261128o04",
@@ -187,28 +198,6 @@
       "status": "auto"
     },
     {
-      "title": "広教、次期学習指導要領見据え「二次元コードの特性」など「情報技術の仕組み」を『事例で学ぶNetモラル』に追加",
-      "url": "https://www.kknews.co.jp/news/20261127o01",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-11-26T22:00:50+00:00",
-      "keywords": [
-        "学習指導要領"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "ポリグロッツ、学校向け英語学習サービスにAI英会話の課題配信機能を追加",
-      "url": "https://www.kknews.co.jp/news/20261127o04",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-11-26T22:00:15+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
       "title": "ICT教育の実践と6年間の学びを紹介、『できる東京成徳大学中学・高等学校』を11月26日に発売",
       "url": "https://edu.watch.impress.co.jp/docs/news/2159222.html",
       "source": "こどもとIT",
@@ -271,6 +260,18 @@
       "source_id": "reseed",
       "published": "2026-11-25T05:45:02+00:00",
       "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "児童生徒の意見を生成AIで分析、教員の見取りを支援する「協働学習ボード」を発表",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2159050.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-11-25T04:30:00+00:00",
+      "keywords": [
+        "生成AI",
         "AI"
       ],
       "status": "auto"
