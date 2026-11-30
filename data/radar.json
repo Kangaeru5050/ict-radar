@@ -1,11 +1,114 @@
 {
-  "generated_at": "2026-11-29T20:30:26.135604+00:00",
+  "generated_at": "2026-11-30T08:20:49.245891+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "高校生のXR制作をAIで支援、鳳凰高校がDXハイスクールの学びを発信",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2160326.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-11-30T04:40:00+00:00",
+      "keywords": [
+        "AI",
+        "DX"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "47都道府県の教委、「学校向けの生成AIの指針」公式サイト確認できたのは9団体 =Uravation調べ=",
+      "url": "https://ict-enews.net/2026/11/30uravation/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-11-30T01:20:09+00:00",
+      "keywords": [
+        "生成AI",
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "学生の留学費用工面、最多は「家族からの返済不要の支援」43.6％ =Mirai Bridge調べ=",
+      "url": "https://ict-enews.net/2026/11/30gcryugaku/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-11-30T01:18:49+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "帰国子女アカデミー、大学出願に向け「自分の言葉で書く力」を育てるAI学習支援導入へ",
+      "url": "https://ict-enews.net/2026/11/30globalka/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-11-30T01:18:15+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "スタディポケット、教職員向け「AI議事録」を提供開始",
+      "url": "https://ict-enews.net/2026/11/30studypocket-2/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-11-30T01:16:19+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "学事出版、『学校図書館DX はじめの一歩　先進10の実践事例』発売",
+      "url": "https://ict-enews.net/2026/11/30gakuji/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-11-30T01:16:08+00:00",
+      "keywords": [
+        "DX"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "学校向けの生成AI指針、Uravationが47都道府県の教委サイトを調査",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2160253.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-11-29T23:00:00+00:00",
+      "keywords": [
+        "生成AI",
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "校務用Macの導入から活用まで紹介、Tooが12月8日に無料セミナー開催",
+      "url": "https://edu.watch.impress.co.jp/docs/news/event/2160247.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-11-29T21:30:00+00:00",
+      "keywords": [
+        "校務"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "いじめ・暴力行為が過去最多、生成AI指針の改訂へ…教育業界ニュースまとめ読み",
+      "url": "https://reseed.resemom.jp/article/2026/11/30/14654.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-11-29T20:55:02+00:00",
+      "keywords": [
+        "生成AI",
+        "AI"
+      ],
+      "status": "auto"
+    },
     {
       "title": "子供の学習におけるAI活用に9割超の親が前向き、約7割が依存や情報の鵜呑みに不安を抱く〜イー・ラーニング研究所調べ",
       "url": "https://www.kknews.co.jp/news/20261129o01",
@@ -14,30 +117,6 @@
       "published": "2026-11-29T01:00:38+00:00",
       "keywords": [
         "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "生成AIが授業の話し合いを支援する「協働学習ボード」を2027年度に提供へ〜スタディポケット",
-      "url": "https://www.kknews.co.jp/news/20261128o04",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-11-28T01:00:39+00:00",
-      "keywords": [
-        "生成AI",
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "若手教員の86%が学校のアナログ環境に衝撃、校務DXを阻むものとは〜システックITソリューション調査",
-      "url": "https://www.kknews.co.jp/news/20261128o02",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-11-28T01:00:23+00:00",
-      "keywords": [
-        "校務",
-        "DX"
       ],
       "status": "auto"
     },
@@ -102,85 +181,6 @@
       "source": "ReseEd",
       "source_id": "reseed",
       "published": "2026-11-27T01:45:03+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "Polimill、自治体向け生成AI「QommonsAI」の活用研修を北海道比布町で実施",
-      "url": "https://ict-enews.net/2026/11/27polimill-4/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-11-27T01:05:21+00:00",
-      "keywords": [
-        "生成AI",
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "Polimill、山梨県市町村総合事務組合で生成AI「QommonsAI」の活用研修を実施",
-      "url": "https://ict-enews.net/2026/11/27polimill-3/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-11-27T01:04:38+00:00",
-      "keywords": [
-        "生成AI",
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "内田洋行と電気通信大学、CBTシステムの研究開発に向けた共同研究講座を開設",
-      "url": "https://ict-enews.net/2026/11/27uchida-5/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-11-27T01:04:26+00:00",
-      "keywords": [
-        "CBT"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "コエテコマネージャー byGMO、AIから教室・スクール運営システムを操作できるMCPサーバー提供開始",
-      "url": "https://ict-enews.net/2026/11/27gmo-5/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-11-27T01:02:35+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "Astermindsとヒューマンリンク、協業し社員の経験に眠る暗黙知をAIで形式知に",
-      "url": "https://ict-enews.net/2026/11/27asterminds/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-11-27T01:02:13+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "C&R社、「IT基礎・AI活用Web/SNSマーケ（オンライン）科」の受講生募集",
-      "url": "https://ict-enews.net/2026/11/27cri-6/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-11-27T01:02:00+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "エデュニア、教材作成の主要工程をAIエージェントで自動化する 「My AI Agent Frontier」正式リリース",
-      "url": "https://ict-enews.net/2026/11/27edunear/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-11-27T01:01:32+00:00",
       "keywords": [
         "AI"
       ],
