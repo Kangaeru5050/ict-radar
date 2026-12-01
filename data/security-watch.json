@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-11-28T03:50:32.638127+00:00",
+  "last_run": "2026-12-01T10:45:26.090973+00:00",
   "note": "一次情報の更新検知用。changed=true は内容確認が必要なことを示し、自動で解釈・公開内容を書き換えない。",
   "sources": [
     {
@@ -16,9 +16,9 @@
       "name": "IPA 情報セキュリティ10大脅威",
       "url": "https://www.ipa.go.jp/security/10threats/index.html",
       "filter": "",
-      "hash": "4a0895bd9aecae77f86e6333ea924d63f9359d194a7457813d6475f7fc94382f",
+      "hash": "297818e06ed6e6cf71f1e097d7afe48cfcf4b39462a7d39bfeef8e7d392c0667",
       "changed": true,
-      "changed_at": "2026-11-28T03:50:32.638127+00:00"
+      "changed_at": "2026-12-01T10:45:26.090973+00:00"
     },
     {
       "id": "npa-cyber",
