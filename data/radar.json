@@ -1,11 +1,100 @@
 {
-  "generated_at": "2026-11-30T08:20:49.245891+00:00",
+  "generated_at": "2026-12-01T02:02:11.327028+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "すららネット、ICT教材「すらら」を活用した自宅学習による出席扱い47都道府県で認定確認",
+      "url": "https://ict-enews.net/2026/12/01surala-23/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-01T01:20:13+00:00",
+      "keywords": [
+        "ICT"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "東京大学 松尾・岩澤研究室、「AI Business Insights AI経営寄附講座 2027」開講",
+      "url": "https://ict-enews.net/2026/12/01u-tokyo-3/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-01T01:18:37+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "武蔵野大学、生成AIを活用した独自学修支援サービス「AI先輩」バージョンアップ",
+      "url": "https://ict-enews.net/2026/12/01musashino-u-2/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-01T01:18:16+00:00",
+      "keywords": [
+        "生成AI",
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "フロレンティナ、情報サイト「AI-Ready.jp」で無料オンライン研修「AI研修」提供開始",
+      "url": "https://ict-enews.net/2026/12/01florentyna/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-01T01:17:16+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "探究の振り返りを進路選択につなぐ、新渡戸文化高校が「キャリタンAI」を導入",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2160626.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-11-30T23:00:00+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "文部科学省、校外活動の安全確保に関するフォローアップ結果と対応を通知",
+      "url": "https://www.kknews.co.jp/news/20261201o02",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-11-30T22:00:42+00:00",
+      "keywords": [
+        "文部科学省"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "電通大と内田洋行、次世代CBT開発の共同研究講座を開設 項目反応理論や適応型テストを研究",
+      "url": "https://www.kknews.co.jp/news/20261201o01",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-11-30T22:00:08+00:00",
+      "keywords": [
+        "CBT"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "校務にMacの選択肢、TooとiOSコンソーシアム…12/8セミナー",
+      "url": "https://reseed.resemom.jp/article/2026/11/30/14661.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-11-30T10:15:02+00:00",
+      "keywords": [
+        "校務"
+      ],
+      "status": "auto"
+    },
     {
       "title": "高校生のXR制作をAIで支援、鳳凰高校がDXハイスクールの学びを発信",
       "url": "https://edu.watch.impress.co.jp/docs/news/2160326.html",
@@ -14,62 +103,6 @@
       "published": "2026-11-30T04:40:00+00:00",
       "keywords": [
         "AI",
-        "DX"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "47都道府県の教委、「学校向けの生成AIの指針」公式サイト確認できたのは9団体 =Uravation調べ=",
-      "url": "https://ict-enews.net/2026/11/30uravation/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-11-30T01:20:09+00:00",
-      "keywords": [
-        "生成AI",
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "学生の留学費用工面、最多は「家族からの返済不要の支援」43.6％ =Mirai Bridge調べ=",
-      "url": "https://ict-enews.net/2026/11/30gcryugaku/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-11-30T01:18:49+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "帰国子女アカデミー、大学出願に向け「自分の言葉で書く力」を育てるAI学習支援導入へ",
-      "url": "https://ict-enews.net/2026/11/30globalka/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-11-30T01:18:15+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "スタディポケット、教職員向け「AI議事録」を提供開始",
-      "url": "https://ict-enews.net/2026/11/30studypocket-2/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-11-30T01:16:19+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "学事出版、『学校図書館DX はじめの一歩　先進10の実践事例』発売",
-      "url": "https://ict-enews.net/2026/11/30gakuji/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-11-30T01:16:08+00:00",
-      "keywords": [
         "DX"
       ],
       "status": "auto"
@@ -105,17 +138,6 @@
       "published": "2026-11-29T20:55:02+00:00",
       "keywords": [
         "生成AI",
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "子供の学習におけるAI活用に9割超の親が前向き、約7割が依存や情報の鵜呑みに不安を抱く〜イー・ラーニング研究所調べ",
-      "url": "https://www.kknews.co.jp/news/20261129o01",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-11-29T01:00:38+00:00",
-      "keywords": [
         "AI"
       ],
       "status": "auto"
@@ -249,29 +271,6 @@
       "source_id": "kodomo-it",
       "published": "2026-11-25T06:00:00+00:00",
       "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "日本語指導をAI同時通訳で支援、スタディポケット27年4月開始",
-      "url": "https://reseed.resemom.jp/article/2026/11/25/14625.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-11-25T05:45:02+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "児童生徒の意見を生成AIで分析、教員の見取りを支援する「協働学習ボード」を発表",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2159050.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-11-25T04:30:00+00:00",
-      "keywords": [
-        "生成AI",
         "AI"
       ],
       "status": "auto"
