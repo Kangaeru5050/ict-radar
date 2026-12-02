@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:02:11.327028+00:00",
+  "generated_at": "2026-12-02T02:27:33.518628+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
@@ -7,33 +7,34 @@
   },
   "items": [
     {
-      "title": "すららネット、ICT教材「すらら」を活用した自宅学習による出席扱い47都道府県で認定確認",
-      "url": "https://ict-enews.net/2026/12/01surala-23/",
+      "title": "ヒューマンアカデミー、次期学習指導要領「情報の領域」新設見据え公立小学校で教員向けAIリテラシー研修実施",
+      "url": "https://ict-enews.net/2026/12/02athuman-5/",
       "source": "ICT教育ニュース",
       "source_id": "ict-enews",
-      "published": "2026-12-01T01:20:13+00:00",
+      "published": "2026-12-02T01:22:40+00:00",
+      "keywords": [
+        "AI",
+        "学習指導要領"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "コドモン、青森県つがる市の放課後児童クラブ等2施設保育ICTサービス「CoDMON」導入",
+      "url": "https://ict-enews.net/2026/12/02codmon-20/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-02T01:21:47+00:00",
       "keywords": [
         "ICT"
       ],
       "status": "auto"
     },
     {
-      "title": "東京大学 松尾・岩澤研究室、「AI Business Insights AI経営寄附講座 2027」開講",
-      "url": "https://ict-enews.net/2026/12/01u-tokyo-3/",
+      "title": "Polimill、自治体向け生成AI「QommonsAI」活用研修（中級編）を群馬県甘楽町で実施",
+      "url": "https://ict-enews.net/2026/12/02polimill-6/",
       "source": "ICT教育ニュース",
       "source_id": "ict-enews",
-      "published": "2026-12-01T01:18:37+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "武蔵野大学、生成AIを活用した独自学修支援サービス「AI先輩」バージョンアップ",
-      "url": "https://ict-enews.net/2026/12/01musashino-u-2/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-01T01:18:16+00:00",
+      "published": "2026-12-02T01:21:33+00:00",
       "keywords": [
         "生成AI",
         "AI"
@@ -41,13 +42,119 @@
       "status": "auto"
     },
     {
-      "title": "フロレンティナ、情報サイト「AI-Ready.jp」で無料オンライン研修「AI研修」提供開始",
-      "url": "https://ict-enews.net/2026/12/01florentyna/",
+      "title": "キャリア教育総研、新渡戸文化高校が進路・キャリア探究支援AI「キャリタンAI」導入",
+      "url": "https://ict-enews.net/2026/12/02career-edu-soken/",
       "source": "ICT教育ニュース",
       "source_id": "ict-enews",
-      "published": "2026-12-01T01:17:16+00:00",
+      "published": "2026-12-02T01:20:53+00:00",
       "keywords": [
         "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "コードタクト、教育特化AI「タクトAI」が日本e-Learning大賞「文部科学大臣賞」受賞",
+      "url": "https://ict-enews.net/2026/12/02codetakt-3/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-02T01:20:42+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "learningBOX、「第23回日本e-Learning大賞」で「AI特別部門賞（個別最適な学び）」受賞",
+      "url": "https://ict-enews.net/2026/12/02learningbox-2/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-02T01:18:18+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "デジタル教科書指針を大臣決定、紙を基本に特性生かす…文科相12/1会見",
+      "url": "https://reseed.resemom.jp/article/2026/12/02/14671.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-02T00:45:03+00:00",
+      "keywords": [
+        "デジタル教科書"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "「丸写しはダメ」児童に伝えたいAI活用の約束、板橋区立志村第二小で教員向け研修",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2161009.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-01T23:00:00+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "学校向け生成AI指針、47都道府県教委の公式公開は9団体 文科省Ver.2.0後の版は5団体〜Uravation調査",
+      "url": "https://www.kknews.co.jp/news/20261202o03",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-01T22:00:30+00:00",
+      "keywords": [
+        "生成AI",
+        "AI",
+        "文科省"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "文部科学省、「消費者教育フェスタ」を1/18に開催　AI社会の消費者教育を実践へ",
+      "url": "https://www.kknews.co.jp/news/20261202o02",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-01T22:00:14+00:00",
+      "keywords": [
+        "AI",
+        "文部科学省"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "次期学習指導要領を見据えた「情報活用能力研修」、SIer・ICT支援員・教育委員会に提供",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2160791.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-01T08:00:00+00:00",
+      "keywords": [
+        "ICT",
+        "教育委員会",
+        "学習指導要領",
+        "情報活用能力"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "生成AIが約3.8万件の課題を添削、通信制高校の実践が受賞",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2160786.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-01T06:00:00+00:00",
+      "keywords": [
+        "生成AI",
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "デジタル教科書の指針案、ハイブリッド中心に2030年導入へ",
+      "url": "https://reseed.resemom.jp/article/2026/12/01/14665.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-01T02:50:44+00:00",
+      "keywords": [
+        "デジタル教科書"
       ],
       "status": "auto"
     },
@@ -70,17 +177,6 @@
       "published": "2026-11-30T22:00:42+00:00",
       "keywords": [
         "文部科学省"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "電通大と内田洋行、次世代CBT開発の共同研究講座を開設 項目反応理論や適応型テストを研究",
-      "url": "https://www.kknews.co.jp/news/20261201o01",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-11-30T22:00:08+00:00",
-      "keywords": [
-        "CBT"
       ],
       "status": "auto"
     },
@@ -181,95 +277,6 @@
       "source": "こどもとIT",
       "source_id": "kodomo-it",
       "published": "2026-11-27T06:00:00+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "不登校の児童生徒が約36万人で過去最多に、文部科学省調査",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2159754.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-11-27T03:03:00+00:00",
-      "keywords": [
-        "文部科学省"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "私大7割でAI活用教育、私大連が調査結果と150事例公開",
-      "url": "https://reseed.resemom.jp/article/2026/11/27/14645.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-11-27T01:45:03+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "子供の描いた絵が3Dに！「Tripo Studio」で広がる、ものづくりの可能性【【連載】EducAItion Times】",
-      "url": "https://edu.watch.impress.co.jp/docs/serial/educaition-times/2159264.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-11-26T23:00:00+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "ICT教育の実践と6年間の学びを紹介、『できる東京成徳大学中学・高等学校』を11月26日に発売",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2159222.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-11-26T06:00:00+00:00",
-      "keywords": [
-        "ICT"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "文科省の教育課程企画特別部会12/7…答申案を議論、傍聴募集",
-      "url": "https://reseed.resemom.jp/article/2026/11/26/14632.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-11-26T03:15:03+00:00",
-      "keywords": [
-        "文科省"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "AI英会話を学校の宿題に、レシピー for Schoolが課題配信機能を搭載",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2159289.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-11-25T23:00:00+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "AI社会の消費者教育を考える、文科省フェスタ1/18東京",
-      "url": "https://reseed.resemom.jp/article/2026/11/25/14630.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-11-25T08:45:03+00:00",
-      "keywords": [
-        "AI",
-        "文科省"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "子供のAI学習、親の9割が期待する一方で「AIへの依存」が不安　イー・ラーニング研究所調べ",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2158978.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-11-25T06:00:00+00:00",
       "keywords": [
         "AI"
       ],
