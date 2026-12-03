@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T02:27:33.518628+00:00",
+  "generated_at": "2026-12-03T07:19:05.120384+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
@@ -7,34 +7,11 @@
   },
   "items": [
     {
-      "title": "ヒューマンアカデミー、次期学習指導要領「情報の領域」新設見据え公立小学校で教員向けAIリテラシー研修実施",
-      "url": "https://ict-enews.net/2026/12/02athuman-5/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-02T01:22:40+00:00",
-      "keywords": [
-        "AI",
-        "学習指導要領"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "コドモン、青森県つがる市の放課後児童クラブ等2施設保育ICTサービス「CoDMON」導入",
-      "url": "https://ict-enews.net/2026/12/02codmon-20/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-02T01:21:47+00:00",
-      "keywords": [
-        "ICT"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "Polimill、自治体向け生成AI「QommonsAI」活用研修（中級編）を群馬県甘楽町で実施",
-      "url": "https://ict-enews.net/2026/12/02polimill-6/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-02T01:21:33+00:00",
+      "title": "生成AI時代、教師は何を学ぶ…東大LTA公開シンポ12/12",
+      "url": "https://reseed.resemom.jp/article/2026/12/03/14688.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-03T06:45:03+00:00",
       "keywords": [
         "生成AI",
         "AI"
@@ -42,33 +19,160 @@
       "status": "auto"
     },
     {
-      "title": "キャリア教育総研、新渡戸文化高校が進路・キャリア探究支援AI「キャリタンAI」導入",
-      "url": "https://ict-enews.net/2026/12/02career-edu-soken/",
+      "title": "e-Craft、「embot」に生成AIの新機能、プログラムの中身を可視化",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2161410.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-03T03:03:00+00:00",
+      "keywords": [
+        "生成AI",
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "次期ICT環境整備方針等の検討へ、WG初会合12/8…傍聴募集",
+      "url": "https://reseed.resemom.jp/article/2026/12/03/14684.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-03T02:45:03+00:00",
+      "keywords": [
+        "ICT"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "●絵も文もAIが作ったペラペラ漫画● 【ちゃのまのAIプロト】  第17話 「なわない家の『家訓』をAIが書く」の巻",
+      "url": "https://ict-enews.net/zoomin/03chanomaai-2/",
       "source": "ICT教育ニュース",
       "source_id": "ict-enews",
-      "published": "2026-12-02T01:20:53+00:00",
+      "published": "2026-12-03T01:17:37+00:00",
       "keywords": [
         "AI"
       ],
       "status": "auto"
     },
     {
-      "title": "コードタクト、教育特化AI「タクトAI」が日本e-Learning大賞「文部科学大臣賞」受賞",
-      "url": "https://ict-enews.net/2026/12/02codetakt-3/",
+      "title": "プログラミングを半年以上学んだ女の子の86%で伸びを確認 =Griteen調べ=",
+      "url": "https://ict-enews.net/2026/12/03griteen/",
       "source": "ICT教育ニュース",
       "source_id": "ict-enews",
-      "published": "2026-12-02T01:20:42+00:00",
+      "published": "2026-12-03T01:15:55+00:00",
+      "keywords": [
+        "プログラミング"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "母子モ、「子育てDX」の「伴走型相談支援サービス」が長崎県平戸市で導入",
+      "url": "https://ict-enews.net/2026/12/03boshimo-10/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-03T01:15:09+00:00",
+      "keywords": [
+        "DX"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "Polimill、自治体向け生成AI「QommonsAI」活用研修を宮崎県国富町で実施",
+      "url": "https://ict-enews.net/2026/12/03polimill-5/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-03T01:14:55+00:00",
+      "keywords": [
+        "生成AI",
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "関西大学、社会人対象の「オンラインリカレント講座」開講　DX・生成AI～",
+      "url": "https://ict-enews.net/2026/12/03kansai-u-2/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-03T01:14:16+00:00",
+      "keywords": [
+        "生成AI",
+        "AI",
+        "DX"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "Too、品川エトワール女子高校のMacBook Air導入事例を公開",
+      "url": "https://ict-enews.net/2026/12/03too/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-03T01:13:40+00:00",
       "keywords": [
         "AI"
       ],
       "status": "auto"
     },
     {
-      "title": "learningBOX、「第23回日本e-Learning大賞」で「AI特別部門賞（個別最適な学び）」受賞",
-      "url": "https://ict-enews.net/2026/12/02learningbox-2/",
+      "title": "クオリティソフト、「ドローンプログラミング言語学習キット」シリーズ累計出荷数6000セット突破",
+      "url": "https://ict-enews.net/2026/12/03qualitysoft-2/",
       "source": "ICT教育ニュース",
       "source_id": "ict-enews",
-      "published": "2026-12-02T01:18:18+00:00",
+      "published": "2026-12-03T01:13:20+00:00",
+      "keywords": [
+        "プログラミング"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "スタディポケット、教員向け「AI議事録」を提供開始 文科省指針の重要性分類候補も表示",
+      "url": "https://www.kknews.co.jp/news/20261203o03",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-02T22:00:31+00:00",
+      "keywords": [
+        "AI",
+        "文科省"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "文科省、デジタル教科書指針を決定 2030年度から紙との「ハイブリッド」を基本に",
+      "url": "https://www.kknews.co.jp/news/20261203o02",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-02T22:00:12+00:00",
+      "keywords": [
+        "文科省",
+        "デジタル教科書"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "板橋区立志村第二小学校で教員向けAIリテラシー研修を実施　RISEとヒューマンアカデミーが支援",
+      "url": "https://www.kknews.co.jp/news/20261203o01",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-02T22:00:11+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "iPad教師手帳、2027年度版を発売…12月中15%OFF",
+      "url": "https://reseed.resemom.jp/article/2026/12/02/14678.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-02T10:15:03+00:00",
+      "keywords": [
+        "iPad"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "教職員向け「AI議事録」を提供開始…スタディポケット",
+      "url": "https://reseed.resemom.jp/article/2026/12/02/14677.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-02T09:45:03+00:00",
       "keywords": [
         "AI"
       ],
@@ -170,17 +274,6 @@
       "status": "auto"
     },
     {
-      "title": "文部科学省、校外活動の安全確保に関するフォローアップ結果と対応を通知",
-      "url": "https://www.kknews.co.jp/news/20261201o02",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-11-30T22:00:42+00:00",
-      "keywords": [
-        "文部科学省"
-      ],
-      "status": "auto"
-    },
-    {
       "title": "校務にMacの選択肢、TooとiOSコンソーシアム…12/8セミナー",
       "url": "https://reseed.resemom.jp/article/2026/11/30/14661.html",
       "source": "ReseEd",
@@ -188,97 +281,6 @@
       "published": "2026-11-30T10:15:02+00:00",
       "keywords": [
         "校務"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "高校生のXR制作をAIで支援、鳳凰高校がDXハイスクールの学びを発信",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2160326.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-11-30T04:40:00+00:00",
-      "keywords": [
-        "AI",
-        "DX"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "学校向けの生成AI指針、Uravationが47都道府県の教委サイトを調査",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2160253.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-11-29T23:00:00+00:00",
-      "keywords": [
-        "生成AI",
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "校務用Macの導入から活用まで紹介、Tooが12月8日に無料セミナー開催",
-      "url": "https://edu.watch.impress.co.jp/docs/news/event/2160247.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-11-29T21:30:00+00:00",
-      "keywords": [
-        "校務"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "いじめ・暴力行為が過去最多、生成AI指針の改訂へ…教育業界ニュースまとめ読み",
-      "url": "https://reseed.resemom.jp/article/2026/11/30/14654.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-11-29T20:55:02+00:00",
-      "keywords": [
-        "生成AI",
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "武蔵野大学の「AI先輩」が進化、対話ログで学びを支援",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2159820.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-11-27T08:00:00+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "校外活動の安全対策、約7割が点検実施…文科省調査",
-      "url": "https://reseed.resemom.jp/article/2026/11/27/14649.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-11-27T06:45:02+00:00",
-      "keywords": [
-        "文科省"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "いじめ・暴力行為が過去最多、不登校35万人超…文科省調査",
-      "url": "https://reseed.resemom.jp/article/2026/11/27/14648.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-11-27T06:25:02+00:00",
-      "keywords": [
-        "文科省"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "スタディポケットがAI議事録を提供、重要性分類の候補を教員に提示",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2159785.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-11-27T06:00:00+00:00",
-      "keywords": [
-        "AI"
       ],
       "status": "auto"
     }
