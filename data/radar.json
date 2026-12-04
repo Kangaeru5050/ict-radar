@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:55:32.292991+00:00",
+  "generated_at": "2026-12-04T20:50:00.757101+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
@@ -270,13 +270,14 @@
       "status": "auto"
     },
     {
-      "title": "校務にMacの選択肢、TooとiOSコンソーシアム…12/8セミナー",
-      "url": "https://reseed.resemom.jp/article/2026/11/30/14661.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-11-30T10:15:02+00:00",
+      "title": "高校生のXR制作をAIで支援、鳳凰高校がDXハイスクールの学びを発信",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2160326.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-11-30T04:40:00+00:00",
       "keywords": [
-        "校務"
+        "AI",
+        "DX"
       ],
       "status": "auto"
     }
