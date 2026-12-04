@@ -1,11 +1,99 @@
 {
-  "generated_at": "2026-12-03T07:19:05.120384+00:00",
+  "generated_at": "2026-12-04T07:55:32.292991+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "27年卒学生、就職活動で AI を利用した学生は 84.9％ =マイナビ調べ=",
+      "url": "https://ict-enews.net/2026/12/04mynavi-2/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-04T00:10:44+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "デジタル人材共創連盟、第4回「全国情報教育コンテスト」応募締切は15日",
+      "url": "https://ict-enews.net/2026/12/04dle/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-04T00:10:21+00:00",
+      "keywords": [
+        "情報教育"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "ロジクール、教育現場向けiPad用キーボード一体型ケース「Rugged Combo」シリーズ3モデル発売",
+      "url": "https://ict-enews.net/2026/12/04logicool/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-04T00:05:59+00:00",
+      "keywords": [
+        "iPad"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "学校教育特化型AIエージェント「AI-Bou」、生徒用の画面を大幅リニューアル",
+      "url": "https://ict-enews.net/2026/12/04trigger-x/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-04T00:05:44+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "タオ、「天神X」幼児版にプログラミング的思考を育む「どこで　かさなるかな」追加",
+      "url": "https://ict-enews.net/2026/12/04tao-st/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-04T00:04:44+00:00",
+      "keywords": [
+        "プログラミング"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "ロジクール、教育現場向けのiPad用キーボード一体型ケース3モデル発表",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2161821.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-04T00:00:00+00:00",
+      "keywords": [
+        "iPad"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "北斗市の農業高校生、実習課題をAIやドローンで解決へ 12/16に成果発表会を開催",
+      "url": "https://www.kknews.co.jp/news/20261204o04",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-03T22:00:58+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "【全国学力テスト】結果を指導改善へ…教育委員会向け分析ツール解説動画",
+      "url": "https://reseed.resemom.jp/article/2026/12/03/14691.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-03T08:15:03+00:00",
+      "keywords": [
+        "教育委員会"
+      ],
+      "status": "auto"
+    },
     {
       "title": "生成AI時代、教師は何を学ぶ…東大LTA公開シンポ12/12",
       "url": "https://reseed.resemom.jp/article/2026/12/03/14688.html",
@@ -38,86 +126,6 @@
       "published": "2026-12-03T02:45:03+00:00",
       "keywords": [
         "ICT"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "●絵も文もAIが作ったペラペラ漫画● 【ちゃのまのAIプロト】  第17話 「なわない家の『家訓』をAIが書く」の巻",
-      "url": "https://ict-enews.net/zoomin/03chanomaai-2/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-03T01:17:37+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "プログラミングを半年以上学んだ女の子の86%で伸びを確認 =Griteen調べ=",
-      "url": "https://ict-enews.net/2026/12/03griteen/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-03T01:15:55+00:00",
-      "keywords": [
-        "プログラミング"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "母子モ、「子育てDX」の「伴走型相談支援サービス」が長崎県平戸市で導入",
-      "url": "https://ict-enews.net/2026/12/03boshimo-10/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-03T01:15:09+00:00",
-      "keywords": [
-        "DX"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "Polimill、自治体向け生成AI「QommonsAI」活用研修を宮崎県国富町で実施",
-      "url": "https://ict-enews.net/2026/12/03polimill-5/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-03T01:14:55+00:00",
-      "keywords": [
-        "生成AI",
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "関西大学、社会人対象の「オンラインリカレント講座」開講　DX・生成AI～",
-      "url": "https://ict-enews.net/2026/12/03kansai-u-2/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-03T01:14:16+00:00",
-      "keywords": [
-        "生成AI",
-        "AI",
-        "DX"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "Too、品川エトワール女子高校のMacBook Air導入事例を公開",
-      "url": "https://ict-enews.net/2026/12/03too/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-03T01:13:40+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "クオリティソフト、「ドローンプログラミング言語学習キット」シリーズ累計出荷数6000セット突破",
-      "url": "https://ict-enews.net/2026/12/03qualitysoft-2/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-03T01:13:20+00:00",
-      "keywords": [
-        "プログラミング"
       ],
       "status": "auto"
     },
@@ -210,18 +218,6 @@
         "生成AI",
         "AI",
         "文科省"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "文部科学省、「消費者教育フェスタ」を1/18に開催　AI社会の消費者教育を実践へ",
-      "url": "https://www.kknews.co.jp/news/20261202o02",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-01T22:00:14+00:00",
-      "keywords": [
-        "AI",
-        "文部科学省"
       ],
       "status": "auto"
     },
