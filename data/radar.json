@@ -1,11 +1,22 @@
 {
-  "generated_at": "2026-12-04T20:50:00.757101+00:00",
+  "generated_at": "2026-12-05T07:44:49.739597+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "Dynabook、日常・学習用途の14型「dynabook M6」とAI対応の16型「C9・C8」を発売",
+      "url": "https://www.kknews.co.jp/news/20261205o04",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-05T01:00:56+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
     {
       "title": "27年卒学生、就職活動で AI を利用した学生は 84.9％ =マイナビ調べ=",
       "url": "https://ict-enews.net/2026/12/04mynavi-2/",
@@ -142,29 +153,6 @@
       "status": "auto"
     },
     {
-      "title": "文科省、デジタル教科書指針を決定 2030年度から紙との「ハイブリッド」を基本に",
-      "url": "https://www.kknews.co.jp/news/20261203o02",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-02T22:00:12+00:00",
-      "keywords": [
-        "文科省",
-        "デジタル教科書"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "板橋区立志村第二小学校で教員向けAIリテラシー研修を実施　RISEとヒューマンアカデミーが支援",
-      "url": "https://www.kknews.co.jp/news/20261203o01",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-02T22:00:11+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
       "title": "iPad教師手帳、2027年度版を発売…12月中15%OFF",
       "url": "https://reseed.resemom.jp/article/2026/12/02/14678.html",
       "source": "ReseEd",
@@ -205,19 +193,6 @@
       "published": "2026-12-01T23:00:00+00:00",
       "keywords": [
         "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "学校向け生成AI指針、47都道府県教委の公式公開は9団体 文科省Ver.2.0後の版は5団体〜Uravation調査",
-      "url": "https://www.kknews.co.jp/news/20261202o03",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-01T22:00:30+00:00",
-      "keywords": [
-        "生成AI",
-        "AI",
-        "文科省"
       ],
       "status": "auto"
     },
@@ -278,6 +253,29 @@
       "keywords": [
         "AI",
         "DX"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "学校向けの生成AI指針、Uravationが47都道府県の教委サイトを調査",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2160253.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-11-29T23:00:00+00:00",
+      "keywords": [
+        "生成AI",
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "校務用Macの導入から活用まで紹介、Tooが12月8日に無料セミナー開催",
+      "url": "https://edu.watch.impress.co.jp/docs/news/event/2160247.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-11-29T21:30:00+00:00",
+      "keywords": [
+        "校務"
       ],
       "status": "auto"
     }
