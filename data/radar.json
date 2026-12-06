@@ -1,11 +1,23 @@
 {
-  "generated_at": "2026-12-05T20:28:59.034176+00:00",
+  "generated_at": "2026-12-06T07:31:02.258808+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "＜応募締切迫る＞文科省共催「全国情報教育コンテスト」が作品募集中　12/15締切〜デジ連",
+      "url": "https://www.kknews.co.jp/news/20261206o01",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-06T01:00:50+00:00",
+      "keywords": [
+        "文科省",
+        "情報教育"
+      ],
+      "status": "auto"
+    },
     {
       "title": "Dynabook、日常・学習用途の14型「dynabook M6」とAI対応の16型「C9・C8」を発売",
       "url": "https://www.kknews.co.jp/news/20261205o04",
@@ -137,18 +149,6 @@
       "published": "2026-12-03T02:45:03+00:00",
       "keywords": [
         "ICT"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "スタディポケット、教員向け「AI議事録」を提供開始 文科省指針の重要性分類候補も表示",
-      "url": "https://www.kknews.co.jp/news/20261203o03",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-02T22:00:31+00:00",
-      "keywords": [
-        "AI",
-        "文科省"
       ],
       "status": "auto"
     },
