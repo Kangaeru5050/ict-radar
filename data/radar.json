@@ -1,11 +1,78 @@
 {
-  "generated_at": "2026-12-08T01:59:05.276721+00:00",
+  "generated_at": "2026-12-08T18:24:37.174692+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "平井聡一郎氏による「情報活用能力研修」の提供開始",
+      "url": "https://reseed.resemom.jp/article/2026/12/08/14732.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-08T08:45:03+00:00",
+      "keywords": [
+        "情報活用能力"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "無償ICT教材「eboard」の利用状況を地図で可視化、自治体ごとに検索可能",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2162865.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-08T08:00:00+00:00",
+      "keywords": [
+        "ICT"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "算数・数学の問題を図で解説、塾向けAIアプリに新機能",
+      "url": "https://reseed.resemom.jp/article/2026/12/08/14729.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-08T07:15:03+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "ヴィリング、放デイ・児童発達支援向け「AIセラピストco-mii」をリニューアル",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2162790.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-08T05:00:00+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "文科省「がん教育シンポジウム」1/29…外部講師との連携考える",
+      "url": "https://reseed.resemom.jp/article/2026/12/08/14727.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-08T04:15:02+00:00",
+      "keywords": [
+        "文科省"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "中教審、学習指導要領改訂へ答申案…情報教育や学校裁量を拡大",
+      "url": "https://reseed.resemom.jp/article/2026/12/08/14726.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-08T03:25:20+00:00",
+      "keywords": [
+        "学習指導要領",
+        "情報教育"
+      ],
+      "status": "auto"
+    },
     {
       "title": "PwC Japan監査法人、長野県佐久穂町立小中学校の「生成AIの利活用に関するガイドライン」策定を支援",
       "url": "https://ict-enews.net/2026/12/08pwc-japan/",
@@ -167,29 +234,6 @@
       "status": "auto"
     },
     {
-      "title": "【全国学力テスト】結果を指導改善へ…教育委員会向け分析ツール解説動画",
-      "url": "https://reseed.resemom.jp/article/2026/12/03/14691.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-12-03T08:15:03+00:00",
-      "keywords": [
-        "教育委員会"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "生成AI時代、教師は何を学ぶ…東大LTA公開シンポ12/12",
-      "url": "https://reseed.resemom.jp/article/2026/12/03/14688.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-12-03T06:45:03+00:00",
-      "keywords": [
-        "生成AI",
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
       "title": "e-Craft、「embot」に生成AIの新機能、プログラムの中身を可視化",
       "url": "https://edu.watch.impress.co.jp/docs/news/2161410.html",
       "source": "こどもとIT",
@@ -198,17 +242,6 @@
       "keywords": [
         "生成AI",
         "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "次期ICT環境整備方針等の検討へ、WG初会合12/8…傍聴募集",
-      "url": "https://reseed.resemom.jp/article/2026/12/03/14684.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-12-03T02:45:03+00:00",
-      "keywords": [
-        "ICT"
       ],
       "status": "auto"
     },
@@ -243,41 +276,6 @@
       "source": "こどもとIT",
       "source_id": "kodomo-it",
       "published": "2026-12-01T06:00:00+00:00",
-      "keywords": [
-        "生成AI",
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "探究の振り返りを進路選択につなぐ、新渡戸文化高校が「キャリタンAI」を導入",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2160626.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-11-30T23:00:00+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "高校生のXR制作をAIで支援、鳳凰高校がDXハイスクールの学びを発信",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2160326.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-11-30T04:40:00+00:00",
-      "keywords": [
-        "AI",
-        "DX"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "学校向けの生成AI指針、Uravationが47都道府県の教委サイトを調査",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2160253.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-11-29T23:00:00+00:00",
       "keywords": [
         "生成AI",
         "AI"
