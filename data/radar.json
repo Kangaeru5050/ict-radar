@@ -1,11 +1,213 @@
 {
-  "generated_at": "2026-12-08T18:24:37.174692+00:00",
+  "generated_at": "2026-12-09T11:20:27.610289+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "東大、生成AI教育のリーダー育成プログラム…第3期募集",
+      "url": "https://reseed.resemom.jp/article/2026/12/09/14747.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-09T08:45:03+00:00",
+      "keywords": [
+        "生成AI",
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "【年末SP Zoom座談会】東北大・香川大・科学大・KUAが語る、大学DXの現在地と展望12/23",
+      "url": "https://reseed.resemom.jp/article/2026/12/09/14743.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-09T06:45:02+00:00",
+      "keywords": [
+        "DX"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "北海道、学校情報化計画改定案…生成AI活用や校務改善を追記",
+      "url": "https://reseed.resemom.jp/article/2026/12/09/14741.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-09T05:45:03+00:00",
+      "keywords": [
+        "生成AI",
+        "AI",
+        "校務"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "IB教育の「振り返り」を考える…文科省セミナー1/30",
+      "url": "https://reseed.resemom.jp/article/2026/12/09/14740.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-09T05:15:03+00:00",
+      "keywords": [
+        "文科省"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "公立小中の耐震化99.9％、非構造部材の対策は66.9％…文科省調査",
+      "url": "https://reseed.resemom.jp/article/2026/12/09/14739.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-09T03:15:03+00:00",
+      "keywords": [
+        "文科省"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "私大入学料の負担軽減、約42％が対応・検討…文科省調査",
+      "url": "https://reseed.resemom.jp/article/2026/12/09/14737.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-09T02:25:02+00:00",
+      "keywords": [
+        "文科省"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "学校教育特化型AIエージェント「AI-Bou」、提出物の添削データ2.4万件の分析結果公開",
+      "url": "https://ict-enews.net/2026/12/09trigger-x/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-09T01:42:49+00:00",
+      "keywords": [
+        "AI",
+        "データ"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "帝国データバンク、「学習塾」の倒産、過去最多ペース　11月までに45件",
+      "url": "https://ict-enews.net/2026/12/09tdb-2/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-09T01:42:30+00:00",
+      "keywords": [
+        "データ"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "子どもの海外大学進学、親の期待は「語学力」43.3％ =Mirai Bridge調べ=",
+      "url": "https://ict-enews.net/2026/12/09raxus/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-09T01:42:06+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "ICT教材eboardの全国での利用状況を見える化した特設サイト「あなたのまちの eboard」公開",
+      "url": "https://ict-enews.net/2026/12/09eboard-4/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-09T01:41:35+00:00",
+      "keywords": [
+        "ICT"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "TechTrain、東京工科大学で特別講義「AI時代を生き抜くために大学生が知るべきこと・やるべきこと」",
+      "url": "https://ict-enews.net/2026/12/09techtrain/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-09T01:41:22+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "TAC、「情報処理安全確保支援士・データベーススペシャリストの合格戦略を45分で解説」9日開催",
+      "url": "https://ict-enews.net/2026/12/09tac-21/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-09T01:40:26+00:00",
+      "keywords": [
+        "データ"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "NITI Technology、塾生向けAI学習アプリ「ブレストAIアカデミー」に「図解モード」搭載",
+      "url": "https://ict-enews.net/2026/12/09niti-technology/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-09T01:39:18+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "インプレス、『いちばんやさしいClaudeの教本 人気講師が教えるAIまかせで実務が回る仕事術』発売",
+      "url": "https://ict-enews.net/2026/12/09impress-5/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-09T01:38:56+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "キャリアボット、大学キャリアセンター向け「面接コーチAI」の提供を全国へ拡大",
+      "url": "https://ict-enews.net/2026/12/09careerbot/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-09T01:38:47+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "問題用紙から解答用紙を自動生成、AI採点テスタスが特許取得",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2163024.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-09T01:30:00+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "チエル、校内無線LAN向け端末認証対応の「Tbridge」新版を2027年2月に提供開始",
+      "url": "https://www.kknews.co.jp/news/20261209o01",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-08T22:00:55+00:00",
+      "keywords": [
+        "端末"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "入試が変われば教育が変わる、内田洋行と電気通信大学が次世代CBTの共同研究講座を開設",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2162610.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-08T21:30:00+00:00",
+      "keywords": [
+        "CBT"
+      ],
+      "status": "auto"
+    },
     {
       "title": "平井聡一郎氏による「情報活用能力研修」の提供開始",
       "url": "https://reseed.resemom.jp/article/2026/12/08/14732.html",
@@ -70,215 +272,6 @@
       "keywords": [
         "学習指導要領",
         "情報教育"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "PwC Japan監査法人、長野県佐久穂町立小中学校の「生成AIの利活用に関するガイドライン」策定を支援",
-      "url": "https://ict-enews.net/2026/12/08pwc-japan/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-08T01:19:40+00:00",
-      "keywords": [
-        "生成AI",
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "ここのば、療育・保育の学びを現場の実践につなげるAI学習支援サービス「ふりかえりNOTE」提供開始",
-      "url": "https://ict-enews.net/2026/12/08coconova/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-08T01:19:28+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "テックジム、ゲームアプリを自作する人向け「生成AIスマホアプリ・ゲーム開発・公開コース」開設",
-      "url": "https://ict-enews.net/2026/12/08techgym-2/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-08T01:17:26+00:00",
-      "keywords": [
-        "生成AI",
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "授業支援クラウド「スクールタクト」、Ruby biz Grand prix 2026で「Ruby×ラーニング賞」受賞",
-      "url": "https://ict-enews.net/2026/12/08codetakt-4/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-08T01:16:13+00:00",
-      "keywords": [
-        "クラウド"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "フロレンティナ、無料の「AI研修」に学校・教育委員会向けの機能を追加",
-      "url": "https://ict-enews.net/2026/12/08florentyna/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-08T01:15:46+00:00",
-      "keywords": [
-        "AI",
-        "教育委員会"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "DAIJOBU、「AIガバナンス・セキュリティ構築支援サービス」提供開始",
-      "url": "https://ict-enews.net/2026/12/08daijobu/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-08T01:15:34+00:00",
-      "keywords": [
-        "AI",
-        "セキュリティ"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "ロジクール、教育向けiPad用キーボード一体型ケース3モデルを1月発売へ",
-      "url": "https://www.kknews.co.jp/news/20261208o02",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-07T22:00:50+00:00",
-      "keywords": [
-        "iPad"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "学校向け生成AI指針、公開は19.1％…47都道府県調査",
-      "url": "https://reseed.resemom.jp/article/2026/12/07/14709.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-12-07T03:15:06+00:00",
-      "keywords": [
-        "生成AI",
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "iPadにもNintendo Switchにも使えるタッチペン「いろいろかける君」、累計販売数5万本に",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2162319.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-07T03:03:00+00:00",
-      "keywords": [
-        "iPad"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "DXハイスクールを契機に進化する高大連携、広島大学が進める教員支援と探究伴走",
-      "url": "https://reseed.resemom.jp/article/2026/12/07/14705.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-12-07T01:15:02+00:00",
-      "keywords": [
-        "DX"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "＜文科省後援＞英語教員の指導力向上へ ELECが12月に冬期研修会と小学校向けワークショップを開催",
-      "url": "https://www.kknews.co.jp/news/20261207o04",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-06T22:00:41+00:00",
-      "keywords": [
-        "文科省"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "デジタル教科書の指針案、日本版DBS新システム開発…教育業界ニュースまとめ読み",
-      "url": "https://reseed.resemom.jp/article/2026/12/07/14703.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-12-06T20:55:02+00:00",
-      "keywords": [
-        "デジタル教科書"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "＜応募締切迫る＞文科省共催「全国情報教育コンテスト」が作品募集中　12/15締切〜デジ連",
-      "url": "https://www.kknews.co.jp/news/20261206o01",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-06T01:00:50+00:00",
-      "keywords": [
-        "文科省",
-        "情報教育"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "ロジクール、教育現場向けのiPad用キーボード一体型ケース3モデル発表",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2161821.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-04T00:00:00+00:00",
-      "keywords": [
-        "iPad"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "e-Craft、「embot」に生成AIの新機能、プログラムの中身を可視化",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2161410.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-03T03:03:00+00:00",
-      "keywords": [
-        "生成AI",
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "「丸写しはダメ」児童に伝えたいAI活用の約束、板橋区立志村第二小で教員向け研修",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2161009.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-01T23:00:00+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "次期学習指導要領を見据えた「情報活用能力研修」、SIer・ICT支援員・教育委員会に提供",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2160791.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-01T08:00:00+00:00",
-      "keywords": [
-        "ICT",
-        "教育委員会",
-        "学習指導要領",
-        "情報活用能力"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "生成AIが約3.8万件の課題を添削、通信制高校の実践が受賞",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2160786.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-01T06:00:00+00:00",
-      "keywords": [
-        "生成AI",
-        "AI"
       ],
       "status": "auto"
     }
