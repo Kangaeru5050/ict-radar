@@ -1,11 +1,45 @@
 {
-  "generated_at": "2026-12-10T03:00:03.107409+00:00",
+  "generated_at": "2026-12-10T22:41:56.960656+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "AI-Ready.jp、学校・教育委員会向けの無料AI研修および授業用クラス機能を提供開始",
+      "url": "https://www.kknews.co.jp/news/20261211o02",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-10T22:00:44+00:00",
+      "keywords": [
+        "AI",
+        "教育委員会"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "通知業務の効率化から大量データ移行まで、3自治体に学ぶBox活用事例[Sponsored]",
+      "url": "https://edu.watch.impress.co.jp/docs/topic/special/2152437.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-10T21:30:00+00:00",
+      "keywords": [
+        "データ"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "LINEヤフー、情報モラル教材「AI情報訓練」を無償提供",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2163458.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-10T03:03:00+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
     {
       "title": "●絵も文もAIが作ったペラペラ漫画● 【ちゃのまのAIプロト】  第18話 「たかし、ああまた忘れてた」の巻",
       "url": "https://ict-enews.net/movie/10chanomaai-2/",
@@ -241,39 +275,6 @@
       "published": "2026-12-09T02:25:02+00:00",
       "keywords": [
         "文科省"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "問題用紙から解答用紙を自動生成、AI採点テスタスが特許取得",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2163024.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-09T01:30:00+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "チエル、校内無線LAN向け端末認証対応の「Tbridge」新版を2027年2月に提供開始",
-      "url": "https://www.kknews.co.jp/news/20261209o01",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-08T22:00:55+00:00",
-      "keywords": [
-        "端末"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "入試が変われば教育が変わる、内田洋行と電気通信大学が次世代CBTの共同研究講座を開設",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2162610.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-08T21:30:00+00:00",
-      "keywords": [
-        "CBT"
       ],
       "status": "auto"
     }
