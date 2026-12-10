@@ -1,11 +1,180 @@
 {
-  "generated_at": "2026-12-09T11:20:27.610289+00:00",
+  "generated_at": "2026-12-10T03:00:03.107409+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "●絵も文もAIが作ったペラペラ漫画● 【ちゃのまのAIプロト】  第18話 「たかし、ああまた忘れてた」の巻",
+      "url": "https://ict-enews.net/movie/10chanomaai-2/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-10T01:00:31+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "小中高「AI情報訓練」無償提供…静岡大・LINEヤフーら",
+      "url": "https://reseed.resemom.jp/article/2026/12/10/14749.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-10T00:45:03+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "LINEヤフー、ソフトバンク・静岡大学と共同開発した情報モラル教材「AI情報訓練」の無償提供開始",
+      "url": "https://ict-enews.net/2026/12/10lycorp/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-10T00:42:11+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "AI型教材「キュビナ」、兵庫県西宮市で正式採用され小中学校60校約3万4500人が利用開始",
+      "url": "https://ict-enews.net/2026/12/10compass-4/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-10T00:41:17+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "東京大学 吉田塁研究室、教育における生成AI活用を推進するリーダー育成プログラム 受講生の募集開始",
+      "url": "https://ict-enews.net/2026/12/10u-tokyo-3/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-10T00:40:34+00:00",
+      "keywords": [
+        "生成AI",
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "12言語・98冊の無料電子図書館「OurDAISY」、開発と運用を支える個人・団体を募集",
+      "url": "https://ict-enews.net/2026/12/10efa-japan/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-10T00:40:09+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "千葉大学教育学部附属中学校 、ICT実践交流会「デジタル学習基盤を前提とした学びの在り方を問う」2月開催",
+      "url": "https://ict-enews.net/2026/12/10chiba-u-2/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-10T00:39:33+00:00",
+      "keywords": [
+        "ICT"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "モータ×センサ攻略 全10演習「ロボット時代のマイコン・プログラミング入門」18日開催",
+      "url": "https://ict-enews.net/2026/12/10zep/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-10T00:39:21+00:00",
+      "keywords": [
+        "プログラミング"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "ワコム、Z会がワコムのポータブルパッドを通信教育向け端末として採用",
+      "url": "https://ict-enews.net/2026/12/10wacom-3/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-10T00:38:18+00:00",
+      "keywords": [
+        "端末"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "AI採点「testus」、問題用紙から解答用紙を自動で作る技術で特許取得",
+      "url": "https://ict-enews.net/2026/12/10microsimulation/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-10T00:38:07+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "生成AIやICTの授業実践を紹介、ロイロノートが公式note開設",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2163200.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-10T00:30:00+00:00",
+      "keywords": [
+        "ICT",
+        "生成AI",
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "西宮市、全市立小中学校60校にAI型教材「キュビナ」を導入　約34,500人が利用",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2163194.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-09T23:00:00+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "文部科学省、「がん教育シンポジウム」を1/29に開催 外部講師との連携で深い学びへ",
+      "url": "https://www.kknews.co.jp/news/20261210o04",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-09T22:00:49+00:00",
+      "keywords": [
+        "文部科学省"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "高専生121人がサイバー技術を競う、「KOSENセキュリティコンテスト2026」開催",
+      "url": "https://www.kknews.co.jp/news/20261210o01",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-09T22:00:17+00:00",
+      "keywords": [
+        "セキュリティ"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "東大の教育×生成AI活用リーダー育成講座、第3期生を募集",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2163415.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-09T21:30:00+00:00",
+      "keywords": [
+        "生成AI",
+        "AI"
+      ],
+      "status": "auto"
+    },
     {
       "title": "東大、生成AI教育のリーダー育成プログラム…第3期募集",
       "url": "https://reseed.resemom.jp/article/2026/12/09/14747.html",
@@ -76,106 +245,6 @@
       "status": "auto"
     },
     {
-      "title": "学校教育特化型AIエージェント「AI-Bou」、提出物の添削データ2.4万件の分析結果公開",
-      "url": "https://ict-enews.net/2026/12/09trigger-x/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-09T01:42:49+00:00",
-      "keywords": [
-        "AI",
-        "データ"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "帝国データバンク、「学習塾」の倒産、過去最多ペース　11月までに45件",
-      "url": "https://ict-enews.net/2026/12/09tdb-2/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-09T01:42:30+00:00",
-      "keywords": [
-        "データ"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "子どもの海外大学進学、親の期待は「語学力」43.3％ =Mirai Bridge調べ=",
-      "url": "https://ict-enews.net/2026/12/09raxus/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-09T01:42:06+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "ICT教材eboardの全国での利用状況を見える化した特設サイト「あなたのまちの eboard」公開",
-      "url": "https://ict-enews.net/2026/12/09eboard-4/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-09T01:41:35+00:00",
-      "keywords": [
-        "ICT"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "TechTrain、東京工科大学で特別講義「AI時代を生き抜くために大学生が知るべきこと・やるべきこと」",
-      "url": "https://ict-enews.net/2026/12/09techtrain/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-09T01:41:22+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "TAC、「情報処理安全確保支援士・データベーススペシャリストの合格戦略を45分で解説」9日開催",
-      "url": "https://ict-enews.net/2026/12/09tac-21/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-09T01:40:26+00:00",
-      "keywords": [
-        "データ"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "NITI Technology、塾生向けAI学習アプリ「ブレストAIアカデミー」に「図解モード」搭載",
-      "url": "https://ict-enews.net/2026/12/09niti-technology/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-09T01:39:18+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "インプレス、『いちばんやさしいClaudeの教本 人気講師が教えるAIまかせで実務が回る仕事術』発売",
-      "url": "https://ict-enews.net/2026/12/09impress-5/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-09T01:38:56+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "キャリアボット、大学キャリアセンター向け「面接コーチAI」の提供を全国へ拡大",
-      "url": "https://ict-enews.net/2026/12/09careerbot/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-09T01:38:47+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
       "title": "問題用紙から解答用紙を自動生成、AI採点テスタスが特許取得",
       "url": "https://edu.watch.impress.co.jp/docs/news/2163024.html",
       "source": "こどもとIT",
@@ -205,73 +274,6 @@
       "published": "2026-12-08T21:30:00+00:00",
       "keywords": [
         "CBT"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "平井聡一郎氏による「情報活用能力研修」の提供開始",
-      "url": "https://reseed.resemom.jp/article/2026/12/08/14732.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-12-08T08:45:03+00:00",
-      "keywords": [
-        "情報活用能力"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "無償ICT教材「eboard」の利用状況を地図で可視化、自治体ごとに検索可能",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2162865.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-08T08:00:00+00:00",
-      "keywords": [
-        "ICT"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "算数・数学の問題を図で解説、塾向けAIアプリに新機能",
-      "url": "https://reseed.resemom.jp/article/2026/12/08/14729.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-12-08T07:15:03+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "ヴィリング、放デイ・児童発達支援向け「AIセラピストco-mii」をリニューアル",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2162790.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-08T05:00:00+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "文科省「がん教育シンポジウム」1/29…外部講師との連携考える",
-      "url": "https://reseed.resemom.jp/article/2026/12/08/14727.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-12-08T04:15:02+00:00",
-      "keywords": [
-        "文科省"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "中教審、学習指導要領改訂へ答申案…情報教育や学校裁量を拡大",
-      "url": "https://reseed.resemom.jp/article/2026/12/08/14726.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-12-08T03:25:20+00:00",
-      "keywords": [
-        "学習指導要領",
-        "情報教育"
       ],
       "status": "auto"
     }
