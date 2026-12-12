@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:04:49.729608+00:00",
+  "generated_at": "2026-12-12T09:33:40.147508+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
@@ -259,22 +259,23 @@
       "status": "auto"
     },
     {
-      "title": "高専生121人がサイバー技術を競う、「KOSENセキュリティコンテスト2026」開催",
-      "url": "https://www.kknews.co.jp/news/20261210o01",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-09T22:00:17+00:00",
-      "keywords": [
-        "セキュリティ"
-      ],
-      "status": "auto"
-    },
-    {
       "title": "東大の教育×生成AI活用リーダー育成講座、第3期生を募集",
       "url": "https://edu.watch.impress.co.jp/docs/news/2163415.html",
       "source": "こどもとIT",
       "source_id": "kodomo-it",
       "published": "2026-12-09T21:30:00+00:00",
+      "keywords": [
+        "生成AI",
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "東大、生成AI教育のリーダー育成プログラム…第3期募集",
+      "url": "https://reseed.resemom.jp/article/2026/12/09/14747.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-09T08:45:03+00:00",
       "keywords": [
         "生成AI",
         "AI"
