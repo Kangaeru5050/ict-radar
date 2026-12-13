@@ -1,11 +1,35 @@
 {
-  "generated_at": "2026-12-12T09:33:40.147508+00:00",
+  "generated_at": "2026-12-13T04:25:17.529853+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "東大・吉田塁研究室、教育の生成AI活用リーダー育成プログラム第3期生を募集 12/25日締切",
+      "url": "https://www.kknews.co.jp/news/20261213o04",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-13T01:00:22+00:00",
+      "keywords": [
+        "生成AI",
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "LINEヤフーなど3者、生成AIの情報モラル教材「AI情報訓練」を無償提供開始",
+      "url": "https://www.kknews.co.jp/news/20261213o02",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-13T01:00:02+00:00",
+      "keywords": [
+        "生成AI",
+        "AI"
+      ],
+      "status": "auto"
+    },
     {
       "title": "日本語教員試験CBTプレテスト、申込受付12/18から…無料",
       "url": "https://reseed.resemom.jp/article/2026/12/11/14765.html",
@@ -157,17 +181,6 @@
       "status": "auto"
     },
     {
-      "title": "黒田塾、東大文系数学の過去問50年分の出題分野を集計したデータベースを無償公開",
-      "url": "https://ict-enews.net/2026/12/11kurodaschool/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-11T00:26:47+00:00",
-      "keywords": [
-        "データ"
-      ],
-      "status": "auto"
-    },
-    {
       "title": "手書きの間取り図がインテリアプランに！ Claudeで理想の部屋づくり【【連載】EducAItion Times】",
       "url": "https://edu.watch.impress.co.jp/docs/serial/educaition-times/2163030.html",
       "source": "こどもとIT",
@@ -175,18 +188,6 @@
       "published": "2026-12-10T23:00:00+00:00",
       "keywords": [
         "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "AI-Ready.jp、学校・教育委員会向けの無料AI研修および授業用クラス機能を提供開始",
-      "url": "https://www.kknews.co.jp/news/20261211o02",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-10T22:00:44+00:00",
-      "keywords": [
-        "AI",
-        "教育委員会"
       ],
       "status": "auto"
     },
@@ -248,17 +249,6 @@
       "status": "auto"
     },
     {
-      "title": "文部科学省、「がん教育シンポジウム」を1/29に開催 外部講師との連携で深い学びへ",
-      "url": "https://www.kknews.co.jp/news/20261210o04",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-09T22:00:49+00:00",
-      "keywords": [
-        "文部科学省"
-      ],
-      "status": "auto"
-    },
-    {
       "title": "東大の教育×生成AI活用リーダー育成講座、第3期生を募集",
       "url": "https://edu.watch.impress.co.jp/docs/news/2163415.html",
       "source": "こどもとIT",
@@ -279,6 +269,17 @@
       "keywords": [
         "生成AI",
         "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "【年末SP Zoom座談会】東北大・香川大・科学大・KUAが語る、大学DXの現在地と展望12/23",
+      "url": "https://reseed.resemom.jp/article/2026/12/09/14743.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-09T06:45:02+00:00",
+      "keywords": [
+        "DX"
       ],
       "status": "auto"
     }
