@@ -1,11 +1,22 @@
 {
-  "generated_at": "2026-12-13T04:25:17.529853+00:00",
+  "generated_at": "2026-12-13T21:34:52.625264+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "子供のSNS年齢確認義務、学習指導要領改訂の答申案…教育業界ニュースまとめ読み",
+      "url": "https://reseed.resemom.jp/article/2026/12/14/14771.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-13T20:55:02+00:00",
+      "keywords": [
+        "学習指導要領"
+      ],
+      "status": "auto"
+    },
     {
       "title": "東大・吉田塁研究室、教育の生成AI活用リーダー育成プログラム第3期生を募集 12/25日締切",
       "url": "https://www.kknews.co.jp/news/20261213o04",
@@ -269,17 +280,6 @@
       "keywords": [
         "生成AI",
         "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "【年末SP Zoom座談会】東北大・香川大・科学大・KUAが語る、大学DXの現在地と展望12/23",
-      "url": "https://reseed.resemom.jp/article/2026/12/09/14743.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-12-09T06:45:02+00:00",
-      "keywords": [
-        "DX"
       ],
       "status": "auto"
     }
