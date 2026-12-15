@@ -46,7 +46,7 @@
 .hero-principles span{padding:6px 10px;border-radius:999px;background:var(--pale);color:var(--green);font-size:11px;font-weight:900}
 .hero-principles b{color:var(--green)}
 .hero:has(.hero-title){max-width:1000px}
-.hero .hero-title{font-size:clamp(46px,6vw,76px);max-width:1000px}
+.hero .hero-title{font-size:clamp(44px,5vw,64px);max-width:1000px}
 .platform-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .platform-grid article{display:flex;flex-direction:column;padding:22px;border:1px solid var(--line);border-radius:17px;background:white}
 .platform-grid article>span{font-size:10px;font-weight:900;letter-spacing:.1em;color:var(--green)}
