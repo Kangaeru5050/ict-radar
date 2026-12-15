@@ -1,0 +1,79 @@
+{
+  "version": "1.0",
+  "last_reviewed": "2026-12-15",
+  "principle": "既存コンテンツとURLを維持し、学ぶ目的に応じて6カテゴリーから到達できるようにする",
+  "categories": [
+    {
+      "id": "radar",
+      "label": "RADAR",
+      "ja": "知る",
+      "description": "教育ICTの変化や、次に調べる言葉に出会う",
+      "items": [
+        {"title": "今日のICT", "url": "index.html#today", "status": "published"},
+        {"title": "新着レーダー", "url": "index.html#live", "status": "published"},
+        {"title": "参考メディア", "url": "index.html#media", "status": "published"}
+      ]
+    },
+    {
+      "id": "academy",
+      "label": "ACADEMY",
+      "ja": "学ぶ",
+      "description": "学校ICTを支える基礎知識を体系的に学ぶ",
+      "items": [
+        {"title": "ネットワーク", "url": "network.html", "status": "published"},
+        {"title": "学校で使う外部機器", "url": "peripherals.html", "status": "published"},
+        {"title": "セキュリティ", "url": "security.html", "status": "published"},
+        {"title": "アカウント・クラウド", "url": "account.html", "status": "published"},
+        {"title": "個人情報・教育データ", "url": "privacy.html", "status": "published"},
+        {"title": "学校ICTと著作権", "url": "copyright.html", "status": "published"},
+        {"title": "教育ICTと一次情報", "url": "policy.html", "status": "published"},
+        {"title": "MDMの基礎と実務", "status": "planned"}
+      ]
+    },
+    {
+      "id": "check",
+      "label": "CHECK",
+      "ja": "測る",
+      "description": "知識の正誤だけでなく、理解と判断の状態を確かめる",
+      "items": [
+        {"title": "今日のクイズ", "url": "index.html#quiz", "status": "published"},
+        {"title": "ICT基礎体力診断", "url": "diagnosis.html", "status": "published"}
+      ]
+    },
+    {
+      "id": "field",
+      "label": "FIELD",
+      "ja": "実践する",
+      "description": "現場の状況を分解し、実施・相談・停止を判断する",
+      "items": [
+        {"title": "場面から探す", "url": "index.html#scene", "status": "published"},
+        {"title": "ネットワークの切り分け", "url": "network.html#diagnose", "status": "published"},
+        {"title": "外部機器の切り分け", "url": "peripherals.html#diagnose", "status": "published"},
+        {"title": "トラブル対応シミュレーター", "status": "planned"},
+        {"title": "ICT支援員の業務範囲と判断基準", "status": "planned"},
+        {"title": "生成AIサービスの利用前確認", "status": "planned"}
+      ]
+    },
+    {
+      "id": "library",
+      "label": "LIBRARY",
+      "ja": "調べる",
+      "description": "一次情報、法令、ガイドライン、公式資料へ戻る",
+      "items": [
+        {"title": "一次情報レーダー", "url": "index.html#sources", "status": "published"},
+        {"title": "サイトマップ・コンテンツ一覧", "url": "sitemap.html", "status": "published"},
+        {"title": "教育著作権の事例集", "status": "planned"}
+      ]
+    },
+    {
+      "id": "career",
+      "label": "CAREER",
+      "ja": "成長する",
+      "description": "ICT支援員の専門性、研修、実務能力を積み上げる",
+      "items": [
+        {"title": "ICT支援員のキャリアマップ", "status": "planned"},
+        {"title": "アカウント・端末管理者スキル", "status": "planned"}
+      ]
+    }
+  ]
+}

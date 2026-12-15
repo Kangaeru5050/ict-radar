@@ -1,18 +1,90 @@
 #!/usr/bin/env python3
 import json
+from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import unquote, urlsplit
 
 ROOT=Path(__file__).resolve().parents[1]
 DATA=ROOT/"data"
 QUICK_IDS=["A01","A10","A12","A17","A19","A24","A30","A31","A36","A40","A43","A47"]
 
 errors=[]
+
+class LinkParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.ids=set()
+        self.links=[]
+
+    def handle_starttag(self, tag, attrs):
+        values=dict(attrs)
+        if values.get("id"):
+            self.ids.add(values["id"])
+        if tag == "a" and values.get("href"):
+            self.links.append(values["href"])
+
 for p in sorted(DATA.glob("*.json")):
     try:
         json.loads(p.read_text(encoding="utf-8"))
         print("OK JSON",p.relative_to(ROOT))
     except Exception as e:
         errors.append(f"{p.relative_to(ROOT)}: {e}")
+
+# Content inventory: six-category structure and published local links
+content_path=DATA/"content-index.json"
+try:
+    content=json.loads(content_path.read_text(encoding="utf-8"))
+    categories=content.get("categories",[])
+    expected={"radar","academy","check","field","library","career"}
+    found={category.get("id") for category in categories}
+    if found != expected:
+        errors.append(f"content-index: category IDs must be {sorted(expected)}, found {sorted(found)}")
+    for category in categories:
+        for item in category.get("items",[]):
+            status=item.get("status")
+            if status not in {"published","planned","reviewing","archived"}:
+                errors.append(f"content-index: {item.get('title','?')} has invalid status {status}")
+            url=item.get("url")
+            if status == "published" and not url:
+                errors.append(f"content-index: published item {item.get('title','?')} needs a URL")
+            if url and not url.startswith(("http://","https://","#")):
+                local_path=url.split("#",1)[0]
+                if local_path and not (ROOT/local_path).exists():
+                    errors.append(f"content-index: missing local target {url}")
+except Exception as e:
+    errors.append(f"content-index: {e}")
+
+# All local HTML links and fragment identifiers
+html_pages={}
+for page in sorted(ROOT.glob("*.html")):
+    try:
+        parser=LinkParser()
+        parser.feed(page.read_text(encoding="utf-8"))
+        html_pages[page.name]=parser
+    except Exception as e:
+        errors.append(f"html: could not parse {page.name}: {e}")
+
+for page_name, parser in html_pages.items():
+    for href in parser.links:
+        split=urlsplit(href)
+        if split.scheme or split.netloc or href.startswith(("mailto:","tel:","javascript:")):
+            continue
+        target_name=unquote(split.path) or page_name
+        if target_name.endswith("/"):
+            target_name += "index.html"
+        target_path=(ROOT/target_name).resolve()
+        try:
+            target_path.relative_to(ROOT.resolve())
+        except ValueError:
+            errors.append(f"html: {page_name} links outside site: {href}")
+            continue
+        if not target_path.exists():
+            errors.append(f"html: {page_name} has missing link target {href}")
+            continue
+        if split.fragment and target_path.suffix == ".html":
+            target_parser=html_pages.get(target_path.name)
+            if target_parser and split.fragment not in target_parser.ids:
+                errors.append(f"html: {page_name} has missing fragment {href}")
 
 questions=[]
 for n in range(1,5):
