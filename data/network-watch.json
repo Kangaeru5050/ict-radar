@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-15T15:35:32.080152+00:00",
+  "last_run": "2026-12-16T09:34:42.090129+00:00",
   "sources": [
     {
       "id": "mext-school-network",
@@ -13,17 +13,17 @@
       "id": "ietf-dhcpv6",
       "name": "IETF RFC 9915",
       "url": "https://datatracker.ietf.org/doc/rfc9915/",
-      "hash": "aacf934780e5c8808f9d5790be342588b0bf2c9000b5416ec4d79ebad05e906f",
+      "hash": "ade4c76b141779d0e9f7084d575432704307f994465debc7d28f9cbcbeca049c",
       "changed": true,
-      "changed_at": "2026-12-15T15:35:32.080152+00:00"
+      "changed_at": "2026-12-16T09:34:42.090129+00:00"
     },
     {
       "id": "ietf-dns-bcp",
       "name": "IETF RFC 10001",
       "url": "https://datatracker.ietf.org/doc/rfc10001/",
-      "hash": "9bd7c5e85df5bf7cf5d02c42806a098177ff31ad481b59a58027b216d668ae81",
+      "hash": "d52ce8892cdf2c2835cf4b1847d4b4db653618b3e90841d94e5879c0545fce30",
       "changed": true,
-      "changed_at": "2026-12-15T15:35:32.080152+00:00"
+      "changed_at": "2026-12-16T09:34:42.090129+00:00"
     }
   ]
 }
