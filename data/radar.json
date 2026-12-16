@@ -1,11 +1,255 @@
 {
-  "generated_at": "2026-12-15T13:56:15.272404+00:00",
+  "generated_at": "2026-12-16T08:33:06.320309+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "タブレット出荷28.6％減、GIGA需要一巡と価格高騰…ＭＭ総研",
+      "url": "https://reseed.resemom.jp/article/2026/12/16/14800.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-16T07:15:07+00:00",
+      "keywords": [
+        "GIGA"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "文科省ら3省「キャリア教育推進連携シンポジウム」1/26…各表彰も",
+      "url": "https://reseed.resemom.jp/article/2026/12/16/14795.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-16T03:15:03+00:00",
+      "keywords": [
+        "文科省"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "AI教材「すらら」で「自らの学びを調整する力」の育成に挑戦／東京都立田柄高等学校",
+      "url": "https://ict-enews.net/2026/12/16surala-20-3/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-16T00:49:18+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "CBTソリューションズ、「趣味で取りたい資格・検定ランキングTOP10」発表",
+      "url": "https://ict-enews.net/2026/12/16cbt-s/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-16T00:47:49+00:00",
+      "keywords": [
+        "CBT"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "「AI 勉強」の検索が2年で3.4倍、「数学 AI」は約5倍に「英語 勉強法」は4割減=TECH NOISY調べ=",
+      "url": "https://ict-enews.net/2026/12/16try-link/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-16T00:47:38+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "高校教員・塾・予備校講師など調査回答者の80.3%が業務でAIを活用=ジェイシー教育研究所調べ=",
+      "url": "https://ict-enews.net/2026/12/16jc-edu-2/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-16T00:47:21+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "九州歯科大学、医療面接で能力向上目指し「AIプラストーク」の導入検証を開始",
+      "url": "https://ict-enews.net/2026/12/16pa-consul/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-16T00:45:46+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "武蔵野大学、学生向け「AIキャリア支援サービス」をトライアル導入",
+      "url": "https://ict-enews.net/2026/12/16musashino-u-5/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-16T00:45:04+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "WRO Japan、「第19回ロボットを活用したプログラミング教育シンポジウム」20日開催",
+      "url": "https://ict-enews.net/2026/12/16wro-japan/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-16T00:44:26+00:00",
+      "keywords": [
+        "プログラミング"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "みんがく、スクールAIに先生がつくる問題を一人ひとりの学びにつなげる「デジタルドリル」機能追加",
+      "url": "https://ict-enews.net/2026/12/16mingaku-4/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-16T00:43:49+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "親がAIと「わが家の教育戦略」を立てる「フレパス」、先行利用の家庭募集",
+      "url": "https://ict-enews.net/2026/12/16motonari/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-16T00:43:37+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "パーソル総研、村田製作所でのリスキリングによるDX人材育成・職種転換の事例を公開",
+      "url": "https://ict-enews.net/2026/12/16persol-group/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-16T00:43:27+00:00",
+      "keywords": [
+        "DX"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "イーライフシステム、採用・キャリア形成・教育をつなぐAI人材基盤「Linkora」の事業展開構想を発表",
+      "url": "https://ict-enews.net/2026/12/16elifes/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-16T00:43:17+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "AI本人認証eラーニング「ONLINE FACE」、「LearnX Awards 2026」4部門でダイヤモンド賞を受賞",
+      "url": "https://ict-enews.net/2026/12/16onlineface/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-16T00:43:00+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "手のひらサイズのロボットが教室に！ 無償プログラミング出張授業の開催校募集",
+      "url": "https://edu.watch.impress.co.jp/docs/news/event/2165115.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-15T23:00:00+00:00",
+      "keywords": [
+        "プログラミング"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "AIが答えを出す時代、「執着」が質を決める～安藤昇・青山学院大学／青山学院中等部講師",
+      "url": "https://www.kknews.co.jp/post_ict/261214_5b",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-15T22:00:58+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "千葉大附属中、ICT実践交流会を2/5にオンライン開催 生徒の生の声交え学びの在り方を議論",
+      "url": "https://www.kknews.co.jp/news/20261216o01",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-15T22:00:50+00:00",
+      "keywords": [
+        "ICT"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "自由進度学習で生成AIと対話～福岡市立草ヶ江小学校がEDIX福岡で授業公開",
+      "url": "https://www.kknews.co.jp/post_ict/261214_5a",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-15T22:00:44+00:00",
+      "keywords": [
+        "生成AI",
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "『災害を乗り越えるための新たな減災教育の提案　ネットワーク（Ｎ助）型減災教育の展開とその可能性』及川幸彦／監修、安渕聖司、鈴木佑司、上田和孝／共同編集",
+      "url": "https://www.kknews.co.jp/post_library/261123_6e",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-15T22:00:42+00:00",
+      "keywords": [
+        "ネットワーク"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "【第20回】KOSENから未来を創造　鳥羽商船高等専門学校「海事DXを担う技術者を養成」",
+      "url": "https://www.kknews.co.jp/post_ict/261214_3b",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-15T22:00:30+00:00",
+      "keywords": [
+        "DX"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "小学生向けロボットプログラミング教室が親子で参加する無料体験会を1/16・17に開催〜ダイコク電機",
+      "url": "https://www.kknews.co.jp/news/20261216o02",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-15T22:00:28+00:00",
+      "keywords": [
+        "プログラミング"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "長野県佐久穂町、学校向け生成AIガイドラインを策定 PwC Japan監査法人が支援",
+      "url": "https://www.kknews.co.jp/news/20261216o03",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-15T22:00:19+00:00",
+      "keywords": [
+        "生成AI",
+        "AI"
+      ],
+      "status": "auto"
+    },
     {
       "title": "子育て手続きオンライン受付8割超も利用1割…こどもDX白書",
       "url": "https://reseed.resemom.jp/article/2026/12/15/14792.html",
@@ -25,256 +269,6 @@
       "published": "2026-12-15T05:15:03+00:00",
       "keywords": [
         "セキュリティ"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "ICT夢コンテスト27事例受賞、文科大臣賞に大津ケ丘第一小",
-      "url": "https://reseed.resemom.jp/article/2026/12/15/14786.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-12-15T04:45:03+00:00",
-      "keywords": [
-        "ICT"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "AIと教員の英作文評価を比較、金沢大学と桐原書店が検証",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2164509.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-15T01:25:00+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "「TDXラジオ」Teacher’s ［Shift］File.297  東京学芸大学 五十嵐 晶子 先生（前編）",
-      "url": "https://ict-enews.net/movie/15tdxradio-4/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-15T01:00:36+00:00",
-      "keywords": [
-        "DX"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "職員のDXスキルを「見える化」できている自治体はわずか0.5％=自治体DX推進協議会がアーカイブ公開=",
-      "url": "https://ict-enews.net/2026/12/15gdx-2/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-15T00:50:48+00:00",
-      "keywords": [
-        "DX"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "近畿大学、「なら近大農法（ICT農法）」で栽培した「コープの農場のいちご」販売開始",
-      "url": "https://ict-enews.net/2026/12/15kindai-4/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-15T00:50:36+00:00",
-      "keywords": [
-        "ICT"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "Play Robotics、法人向け「フィジカルAI基礎研修」第1期の募集開始",
-      "url": "https://ict-enews.net/2026/12/15play-robotics/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-15T00:49:52+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "ラーニングシステム、レゴエデュケーション サイエンスの学習指導要領対応資料を公開",
-      "url": "https://ict-enews.net/2026/12/15learningsystems/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-15T00:47:41+00:00",
-      "keywords": [
-        "学習指導要領"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "ヴァレイン、中小企業向けAI顧問プラン「AiiPo⁠ ⁠for⁠ ⁠Biz」提⁠供⁠開⁠始",
-      "url": "https://ict-enews.net/2026/12/15valleyin/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-15T00:47:31+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "光村図書がAI英語学習アプリを開発、2027年発売予定",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2164744.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-14T23:45:00+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "給食無償化と不登校家庭への支援を学ぶオンライン学習会を1/13に開催　文科省担当者らが登壇〜多様な学びプロジェクト",
-      "url": "https://www.kknews.co.jp/news/20261215o02",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-14T22:00:50+00:00",
-      "keywords": [
-        "文科省"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "私立大70%が生成AI指針を公開、課題の扱いは7割超が教員判断に AIエージェントへの言及はゼロ〜Uravation調査",
-      "url": "https://www.kknews.co.jp/news/20261215o03",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-14T22:00:45+00:00",
-      "keywords": [
-        "生成AI",
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "AIの言う通りにしない子供を育てる　AIに指示を出す業務形態に＜福岡市教育委員会 教育ICT推進課活用推進係 清水理係長＞",
-      "url": "https://www.kknews.co.jp/post_ict/261214_4a",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-14T22:00:44+00:00",
-      "keywords": [
-        "ICT",
-        "AI",
-        "教育委員会"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "AI活用でチーム力を向上　個人の経験をチームの財産に～業務改善と授業改善はセットで考える　＜福岡市立草ヶ江小学校　西畑英彦教頭＞",
-      "url": "https://www.kknews.co.jp/post_ict/261214_4f",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-14T22:00:40+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "教育DX推進に向け3団体が関文科相に情報セキュリティ強化を提言",
-      "url": "https://www.kknews.co.jp/news/20261215o04",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-14T22:00:33+00:00",
-      "keywords": [
-        "DX",
-        "セキュリティ"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "＜12/25締切＞教育DXに取り組む市町村を表彰する「教育DX推進自治体表彰2026」応募受付中〜ICT CONNECT21",
-      "url": "https://www.kknews.co.jp/news/20261215oo04",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-14T22:00:29+00:00",
-      "keywords": [
-        "ICT",
-        "DX"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "教育データ活用を全校展開　「見える化」の先を目指す＜鹿児島市教育委員会　教育DX担当　木田博部長＞",
-      "url": "https://www.kknews.co.jp/post_ict/261214_4c",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-14T22:00:13+00:00",
-      "keywords": [
-        "DX",
-        "教育委員会",
-        "データ"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "伴走型支援で教員の ｢やってみたい｣を育む　一斉型研修からメンター研修へ＜熊本市教育委員会　教育センター　山下若菜指導主事＞",
-      "url": "https://www.kknews.co.jp/post_ict/261214_4b",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-14T22:00:10+00:00",
-      "keywords": [
-        "教育委員会"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "長崎大学、デルの小型ワークステーションでローカル完結型の生成AI基盤を構築",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2164742.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-14T22:00:00+00:00",
-      "keywords": [
-        "生成AI",
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "桐原書店と金沢大、AI英作文支援で共同研究…約200人が体験",
-      "url": "https://reseed.resemom.jp/article/2026/12/14/14782.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-12-14T08:15:03+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "興味や価値観の整理を支援、進路指導AI「しろちゃん」が進化",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2164390.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-14T07:30:00+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "いーたいけんアワード、最終審査進出11件決定…文科省",
-      "url": "https://reseed.resemom.jp/article/2026/12/14/14777.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-12-14T04:45:02+00:00",
-      "keywords": [
-        "文科省"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "情報教育の時数確保、他教科への影響説明…文科相12/11会見",
-      "url": "https://reseed.resemom.jp/article/2026/12/14/14776.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-12-14T03:45:03+00:00",
-      "keywords": [
-        "情報教育"
       ],
       "status": "auto"
     }
