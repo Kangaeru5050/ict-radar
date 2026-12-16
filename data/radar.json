@@ -1,11 +1,22 @@
 {
-  "generated_at": "2026-12-16T08:33:06.320309+00:00",
+  "generated_at": "2026-12-16T21:03:40.699299+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "高校学習指導要領調査、資料の読取りに成果…根拠説明に課題",
+      "url": "https://reseed.resemom.jp/article/2026/12/16/14803.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-16T09:15:02+00:00",
+      "keywords": [
+        "学習指導要領"
+      ],
+      "status": "auto"
+    },
     {
       "title": "タブレット出荷28.6％減、GIGA需要一巡と価格高騰…ＭＭ総研",
       "url": "https://reseed.resemom.jp/article/2026/12/16/14800.html",
@@ -258,17 +269,6 @@
       "published": "2026-12-15T08:15:03+00:00",
       "keywords": [
         "DX"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "教育情報セキュリティ強化へ、3団体が財政支援など提言",
-      "url": "https://reseed.resemom.jp/article/2026/12/15/14787.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-12-15T05:15:03+00:00",
-      "keywords": [
-        "セキュリティ"
       ],
       "status": "auto"
     }
