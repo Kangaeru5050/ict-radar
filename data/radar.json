@@ -1,11 +1,35 @@
 {
-  "generated_at": "2026-12-16T21:03:40.699299+00:00",
+  "generated_at": "2026-12-17T05:52:16.204396+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
-    "successful_sources": 4,
-    "failed_sources": 0
+    "successful_sources": 3,
+    "failed_sources": 1
   },
   "items": [
+    {
+      "title": "【AXIES2026】統合IDとデータ基盤を軸に、AI時代の大学ICT環境を再構築…大阪大学",
+      "url": "https://reseed.resemom.jp/article/2026/12/17/14808.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-17T03:45:03+00:00",
+      "keywords": [
+        "ICT",
+        "AI",
+        "データ"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "小中学生が一番好きなのはゲーム、45.2％は好きなことを調べるためにAIを活用",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2165292.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-16T21:50:00+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
     {
       "title": "高校学習指導要領調査、資料の読取りに成果…根拠説明に課題",
       "url": "https://reseed.resemom.jp/article/2026/12/16/14803.html",
@@ -217,51 +241,6 @@
       "status": "auto"
     },
     {
-      "title": "『災害を乗り越えるための新たな減災教育の提案　ネットワーク（Ｎ助）型減災教育の展開とその可能性』及川幸彦／監修、安渕聖司、鈴木佑司、上田和孝／共同編集",
-      "url": "https://www.kknews.co.jp/post_library/261123_6e",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-15T22:00:42+00:00",
-      "keywords": [
-        "ネットワーク"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "【第20回】KOSENから未来を創造　鳥羽商船高等専門学校「海事DXを担う技術者を養成」",
-      "url": "https://www.kknews.co.jp/post_ict/261214_3b",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-15T22:00:30+00:00",
-      "keywords": [
-        "DX"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "小学生向けロボットプログラミング教室が親子で参加する無料体験会を1/16・17に開催〜ダイコク電機",
-      "url": "https://www.kknews.co.jp/news/20261216o02",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-15T22:00:28+00:00",
-      "keywords": [
-        "プログラミング"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "長野県佐久穂町、学校向け生成AIガイドラインを策定 PwC Japan監査法人が支援",
-      "url": "https://www.kknews.co.jp/news/20261216o03",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-15T22:00:19+00:00",
-      "keywords": [
-        "生成AI",
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
       "title": "子育て手続きオンライン受付8割超も利用1割…こどもDX白書",
       "url": "https://reseed.resemom.jp/article/2026/12/15/14792.html",
       "source": "ReseEd",
@@ -269,6 +248,28 @@
       "published": "2026-12-15T08:15:03+00:00",
       "keywords": [
         "DX"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "教育情報セキュリティ強化へ、3団体が財政支援など提言",
+      "url": "https://reseed.resemom.jp/article/2026/12/15/14787.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-15T05:15:03+00:00",
+      "keywords": [
+        "セキュリティ"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "ICT夢コンテスト27事例受賞、文科大臣賞に大津ケ丘第一小",
+      "url": "https://reseed.resemom.jp/article/2026/12/15/14786.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-15T04:45:03+00:00",
+      "keywords": [
+        "ICT"
       ],
       "status": "auto"
     }
