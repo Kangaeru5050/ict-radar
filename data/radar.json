@@ -1,11 +1,22 @@
 {
-  "generated_at": "2026-12-17T05:52:16.204396+00:00",
+  "generated_at": "2026-12-17T13:02:55.573643+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
-    "successful_sources": 3,
-    "failed_sources": 1
+    "successful_sources": 4,
+    "failed_sources": 0
   },
   "items": [
+    {
+      "title": "学校で始めるドローンプログラミング、HDLが導入ガイド公開",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2165501.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-17T08:00:00+00:00",
+      "keywords": [
+        "プログラミング"
+      ],
+      "status": "auto"
+    },
     {
       "title": "【AXIES2026】統合IDとデータ基盤を軸に、AI時代の大学ICT環境を再構築…大阪大学",
       "url": "https://reseed.resemom.jp/article/2026/12/17/14808.html",
@@ -16,6 +27,95 @@
         "ICT",
         "AI",
         "データ"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "●絵も文もAIが作ったペラペラ漫画● 【ちゃのまのAIプロト】  第19話 「プロト、家族の一員になる」の巻",
+      "url": "https://ict-enews.net/zoomin/17chanonaai/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-17T01:05:21+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "AIを活用する管理職の6割超がプレイング業務の「負担軽減」を実感= AtWILL調べ=",
+      "url": "https://ict-enews.net/2026/12/17atwill-corp/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-17T01:02:15+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "ストリート、教育業界の検索広告で「AI」訴求が半年で2.4倍に増加",
+      "url": "https://ict-enews.net/2026/12/17street-inc/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-17T01:02:02+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "三菱総研DCS、小中学校向け「ロボットプログラミング入門」無償出張授業　開催希望校募集",
+      "url": "https://ict-enews.net/2026/12/17dcs/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-17T01:01:18+00:00",
+      "keywords": [
+        "プログラミング"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "同志社大学、小学生対象体験イベント「プログラミングで作曲！」26日開催",
+      "url": "https://ict-enews.net/2026/12/17doshisha/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-17T01:00:21+00:00",
+      "keywords": [
+        "プログラミング"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "日本教育メディア学会、「AI時代のメディアリテラシーの基礎基本」1月23日開催",
+      "url": "https://ict-enews.net/2026/12/17jaems-2/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-17T00:59:48+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "フルノシステムズ、SaaS型ネットワーク管理システム「UNIFASクラウド」の新バージョン提供開始",
+      "url": "https://ict-enews.net/2026/12/17furunosystems-4/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-17T00:59:24+00:00",
+      "keywords": [
+        "ネットワーク",
+        "クラウド"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "AI英会話「スピーク」、新たに「韓国語コース」を提供開始",
+      "url": "https://ict-enews.net/2026/12/17speak/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-17T00:59:12+00:00",
+      "keywords": [
+        "AI"
       ],
       "status": "auto"
     },
@@ -60,138 +160,6 @@
       "published": "2026-12-16T03:15:03+00:00",
       "keywords": [
         "文科省"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "AI教材「すらら」で「自らの学びを調整する力」の育成に挑戦／東京都立田柄高等学校",
-      "url": "https://ict-enews.net/2026/12/16surala-20-3/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-16T00:49:18+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "CBTソリューションズ、「趣味で取りたい資格・検定ランキングTOP10」発表",
-      "url": "https://ict-enews.net/2026/12/16cbt-s/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-16T00:47:49+00:00",
-      "keywords": [
-        "CBT"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "「AI 勉強」の検索が2年で3.4倍、「数学 AI」は約5倍に「英語 勉強法」は4割減=TECH NOISY調べ=",
-      "url": "https://ict-enews.net/2026/12/16try-link/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-16T00:47:38+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "高校教員・塾・予備校講師など調査回答者の80.3%が業務でAIを活用=ジェイシー教育研究所調べ=",
-      "url": "https://ict-enews.net/2026/12/16jc-edu-2/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-16T00:47:21+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "九州歯科大学、医療面接で能力向上目指し「AIプラストーク」の導入検証を開始",
-      "url": "https://ict-enews.net/2026/12/16pa-consul/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-16T00:45:46+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "武蔵野大学、学生向け「AIキャリア支援サービス」をトライアル導入",
-      "url": "https://ict-enews.net/2026/12/16musashino-u-5/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-16T00:45:04+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "WRO Japan、「第19回ロボットを活用したプログラミング教育シンポジウム」20日開催",
-      "url": "https://ict-enews.net/2026/12/16wro-japan/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-16T00:44:26+00:00",
-      "keywords": [
-        "プログラミング"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "みんがく、スクールAIに先生がつくる問題を一人ひとりの学びにつなげる「デジタルドリル」機能追加",
-      "url": "https://ict-enews.net/2026/12/16mingaku-4/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-16T00:43:49+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "親がAIと「わが家の教育戦略」を立てる「フレパス」、先行利用の家庭募集",
-      "url": "https://ict-enews.net/2026/12/16motonari/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-16T00:43:37+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "パーソル総研、村田製作所でのリスキリングによるDX人材育成・職種転換の事例を公開",
-      "url": "https://ict-enews.net/2026/12/16persol-group/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-16T00:43:27+00:00",
-      "keywords": [
-        "DX"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "イーライフシステム、採用・キャリア形成・教育をつなぐAI人材基盤「Linkora」の事業展開構想を発表",
-      "url": "https://ict-enews.net/2026/12/16elifes/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-16T00:43:17+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "AI本人認証eラーニング「ONLINE FACE」、「LearnX Awards 2026」4部門でダイヤモンド賞を受賞",
-      "url": "https://ict-enews.net/2026/12/16onlineface/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-16T00:43:00+00:00",
-      "keywords": [
-        "AI"
       ],
       "status": "auto"
     },
@@ -270,6 +238,40 @@
       "published": "2026-12-15T04:45:03+00:00",
       "keywords": [
         "ICT"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "AIと教員の英作文評価を比較、金沢大学と桐原書店が検証",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2164509.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-15T01:25:00+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "光村図書がAI英語学習アプリを開発、2027年発売予定",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2164744.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-14T23:45:00+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "長崎大学、デルの小型ワークステーションでローカル完結型の生成AI基盤を構築",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2164742.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-14T22:00:00+00:00",
+      "keywords": [
+        "生成AI",
+        "AI"
       ],
       "status": "auto"
     }
