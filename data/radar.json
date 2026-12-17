@@ -1,11 +1,22 @@
 {
-  "generated_at": "2026-12-17T13:02:55.573643+00:00",
+  "generated_at": "2026-12-17T22:04:15.708894+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "デジタル教科書の選択、88.9％の高校教員が現場判断を希望",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2165868.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-17T21:30:00+00:00",
+      "keywords": [
+        "デジタル教科書"
+      ],
+      "status": "auto"
+    },
     {
       "title": "学校で始めるドローンプログラミング、HDLが導入ガイド公開",
       "url": "https://edu.watch.impress.co.jp/docs/news/2165501.html",
@@ -193,18 +204,6 @@
       "published": "2026-12-15T22:00:50+00:00",
       "keywords": [
         "ICT"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "自由進度学習で生成AIと対話～福岡市立草ヶ江小学校がEDIX福岡で授業公開",
-      "url": "https://www.kknews.co.jp/post_ict/261214_5a",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-15T22:00:44+00:00",
-      "keywords": [
-        "生成AI",
-        "AI"
       ],
       "status": "auto"
     },
