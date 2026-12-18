@@ -1,11 +1,22 @@
 {
-  "generated_at": "2026-12-18T05:21:57.292903+00:00",
+  "generated_at": "2026-12-18T12:44:10.832338+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "富士ソフト、教育データを活用した不登校支援モデルを検証",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2165965.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-18T08:00:00+00:00",
+      "keywords": [
+        "データ"
+      ],
+      "status": "auto"
+    },
     {
       "title": "Google、学校・保護者にAI製品の管理機能を提供",
       "url": "https://reseed.resemom.jp/article/2026/12/18/14817.html",
@@ -209,39 +220,6 @@
       "status": "auto"
     },
     {
-      "title": "子育て手続きオンライン受付8割超も利用1割…こどもDX白書",
-      "url": "https://reseed.resemom.jp/article/2026/12/15/14792.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-12-15T08:15:03+00:00",
-      "keywords": [
-        "DX"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "教育情報セキュリティ強化へ、3団体が財政支援など提言",
-      "url": "https://reseed.resemom.jp/article/2026/12/15/14787.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-12-15T05:15:03+00:00",
-      "keywords": [
-        "セキュリティ"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "ICT夢コンテスト27事例受賞、文科大臣賞に大津ケ丘第一小",
-      "url": "https://reseed.resemom.jp/article/2026/12/15/14786.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-12-15T04:45:03+00:00",
-      "keywords": [
-        "ICT"
-      ],
-      "status": "auto"
-    },
-    {
       "title": "AIと教員の英作文評価を比較、金沢大学と桐原書店が検証",
       "url": "https://edu.watch.impress.co.jp/docs/news/2164509.html",
       "source": "こどもとIT",
@@ -272,6 +250,28 @@
       "keywords": [
         "生成AI",
         "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "興味や価値観の整理を支援、進路指導AI「しろちゃん」が進化",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2164390.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-14T07:30:00+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "GIGA需要一巡、国内タブレット出荷台数が28.6％減　ＭＭ総研調査",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2164374.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-13T23:00:00+00:00",
+      "keywords": [
+        "GIGA"
       ],
       "status": "auto"
     }
