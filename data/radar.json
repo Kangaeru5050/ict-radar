@@ -1,11 +1,56 @@
 {
-  "generated_at": "2026-12-18T21:58:36.376681+00:00",
+  "generated_at": "2026-12-19T05:11:09.108993+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "文科省とNITE、1人1台端末の安全な使用を促す啓発チラシを作成",
+      "url": "https://www.kknews.co.jp/news/20261219o04",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-19T01:00:44+00:00",
+      "keywords": [
+        "文科省",
+        "端末"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "AI時代に求められるホワイトハッカーを高校生から育成！「サイバークエスト2026」参加チーム募集中",
+      "url": "https://www.kknews.co.jp/news/20261219o02",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-19T01:00:41+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "光村図書、AI英語学習アプリ「TOC-ME! for students」を2027年発売予定",
+      "url": "https://www.kknews.co.jp/news/20261219o03",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-19T01:00:36+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "職員のDXスキル可視化はわずか0.5% 自治体DX推進協議会が調査報告会のアーカイブ配信を開始",
+      "url": "https://www.kknews.co.jp/news/20261219o01",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-19T01:00:10+00:00",
+      "keywords": [
+        "DX"
+      ],
+      "status": "auto"
+    },
     {
       "title": "富士ソフト、教育データを活用した不登校支援モデルを検証",
       "url": "https://edu.watch.impress.co.jp/docs/news/2165965.html",
@@ -227,51 +272,6 @@
       "published": "2026-12-15T01:25:00+00:00",
       "keywords": [
         "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "光村図書がAI英語学習アプリを開発、2027年発売予定",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2164744.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-14T23:45:00+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "長崎大学、デルの小型ワークステーションでローカル完結型の生成AI基盤を構築",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2164742.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-14T22:00:00+00:00",
-      "keywords": [
-        "生成AI",
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "興味や価値観の整理を支援、進路指導AI「しろちゃん」が進化",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2164390.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-14T07:30:00+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "GIGA需要一巡、国内タブレット出荷台数が28.6％減　ＭＭ総研調査",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2164374.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-13T23:00:00+00:00",
-      "keywords": [
-        "GIGA"
       ],
       "status": "auto"
     }
