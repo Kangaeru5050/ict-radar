@@ -1,11 +1,22 @@
 {
-  "generated_at": "2026-12-19T21:17:22.909983+00:00",
+  "generated_at": "2026-12-20T04:59:11.799430+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "3省合同「キャリア教育推進連携シンポジウム」を1/26に開催 表彰式やAI時代の講演、後日YouTube配信も",
+      "url": "https://www.kknews.co.jp/news/20261220o02",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-20T01:00:47+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
     {
       "title": "文科省とNITE、1人1台端末の安全な使用を促す啓発チラシを作成",
       "url": "https://www.kknews.co.jp/news/20261219o04",
@@ -261,17 +272,6 @@
       "published": "2026-12-15T23:00:00+00:00",
       "keywords": [
         "プログラミング"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "AIと教員の英作文評価を比較、金沢大学と桐原書店が検証",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2164509.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-15T01:25:00+00:00",
-      "keywords": [
-        "AI"
       ],
       "status": "auto"
     }
