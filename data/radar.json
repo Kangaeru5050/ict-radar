@@ -1,11 +1,35 @@
 {
-  "generated_at": "2026-12-21T05:39:51.385799+00:00",
+  "generated_at": "2026-12-21T15:18:49.060659+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "文科省、社会教育・PTAなど4分野で大臣表彰",
+      "url": "https://reseed.resemom.jp/article/2026/12/21/14844.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-21T09:45:03+00:00",
+      "keywords": [
+        "文科省"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "【AXIES2026】生成AI時代の大学ICT基盤を議論…日本マイクロソフト",
+      "url": "https://reseed.resemom.jp/article/2026/12/21/14843.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-21T09:15:03+00:00",
+      "keywords": [
+        "ICT",
+        "生成AI",
+        "AI"
+      ],
+      "status": "auto"
+    },
     {
       "title": "【AXIES2026】AIエージェントの全学活用へ、鍵を握るデータ基盤の整備…東北大学",
       "url": "https://reseed.resemom.jp/article/2026/12/21/14838.html",
@@ -237,17 +261,6 @@
       "status": "auto"
     },
     {
-      "title": "高校学習指導要領調査、資料の読取りに成果…根拠説明に課題",
-      "url": "https://reseed.resemom.jp/article/2026/12/16/14803.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-12-16T09:15:02+00:00",
-      "keywords": [
-        "学習指導要領"
-      ],
-      "status": "auto"
-    },
-    {
       "title": "手のひらサイズのロボットが教室に！ 無償プログラミング出張授業の開催校募集",
       "url": "https://edu.watch.impress.co.jp/docs/news/event/2165115.html",
       "source": "こどもとIT",
@@ -264,17 +277,6 @@
       "source": "こどもとIT",
       "source_id": "kodomo-it",
       "published": "2026-12-15T01:25:00+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "光村図書がAI英語学習アプリを開発、2027年発売予定",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2164744.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-14T23:45:00+00:00",
       "keywords": [
         "AI"
       ],
