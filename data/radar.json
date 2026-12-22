@@ -1,11 +1,47 @@
 {
-  "generated_at": "2026-12-22T13:59:24.005141+00:00",
+  "generated_at": "2026-12-22T23:05:45.067783+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "富士ソフト、5年連続で文科省の実証事業に採択 教育メタバースのデータ活用で不登校支援を検証",
+      "url": "https://www.kknews.co.jp/news/20261223o03",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-22T22:00:29+00:00",
+      "keywords": [
+        "文科省",
+        "データ"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "首都圏の中学入試実施校、授業での生成AI活用が72％に 4年間で3倍超、校務活用は86.7％〜ONETES調査から",
+      "url": "https://www.kknews.co.jp/news/20261223o01",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-22T22:00:11+00:00",
+      "keywords": [
+        "生成AI",
+        "AI",
+        "校務"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "文部科学省、「国際バカロレア（IB）教育ウィンターセミナー」を1/30にオンラインで開催",
+      "url": "https://www.kknews.co.jp/news/20261223o02",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-22T22:00:07+00:00",
+      "keywords": [
+        "文部科学省"
+      ],
+      "status": "auto"
+    },
     {
       "title": "AI時代の学生評価、見直し方向性を提示…OECD",
       "url": "https://reseed.resemom.jp/article/2026/12/22/14853.html",
@@ -206,17 +242,6 @@
       "status": "auto"
     },
     {
-      "title": "『学校図書館DX はじめの一歩 先進10の実践事例』野口武悟／編著",
-      "url": "https://www.kknews.co.jp/post_library/261214_7f",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-20T22:00:18+00:00",
-      "keywords": [
-        "DX"
-      ],
-      "status": "auto"
-    },
-    {
       "title": "富士ソフト、教育データを活用した不登校支援モデルを検証",
       "url": "https://edu.watch.impress.co.jp/docs/news/2165965.html",
       "source": "こどもとIT",
@@ -258,28 +283,6 @@
       "published": "2026-12-17T21:30:00+00:00",
       "keywords": [
         "デジタル教科書"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "学校で始めるドローンプログラミング、HDLが導入ガイド公開",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2165501.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-17T08:00:00+00:00",
-      "keywords": [
-        "プログラミング"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "小中学生が一番好きなのはゲーム、45.2％は好きなことを調べるためにAIを活用",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2165292.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-16T21:50:00+00:00",
-      "keywords": [
-        "AI"
       ],
       "status": "auto"
     }
