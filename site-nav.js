@@ -15,7 +15,7 @@
     ['library', 'LIBRARY｜調べる'],
     ['career', 'CAREER｜成長']
   ];
-  const academyPages = new Set(['network.html', 'peripherals.html', 'security.html', 'account.html', 'privacy.html', 'copyright.html', 'policy.html']);
+  const academyPages = new Set(['network.html', 'peripherals.html', 'security.html', 'account.html', 'privacy.html', 'copyright.html', 'policy.html', 'vdi.html']);
   const page = location.pathname.split('/').pop() || 'index.html';
   const current = academyPages.has(page) ? 'academy' : page === 'diagnosis.html' ? 'check' : '';
   const globalNav = document.createElement('nav');
