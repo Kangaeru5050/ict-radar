@@ -1,11 +1,92 @@
 {
-  "generated_at": "2026-12-22T00:34:32.559666+00:00",
+  "generated_at": "2026-12-22T13:59:24.005141+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "AI時代の学生評価、見直し方向性を提示…OECD",
+      "url": "https://reseed.resemom.jp/article/2026/12/22/14853.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-22T08:15:03+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "生成AIで多様な子供の学びを支援、コニカミノルタが教職員向け動画を配信",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2166622.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-22T01:30:00+00:00",
+      "keywords": [
+        "生成AI",
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "アンケート依頼「学校現場の『いま』を探る：端末利活用と生成AI活用アンケート」",
+      "url": "https://ict-enews.net/2026/12/22ictconnect21/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-22T01:25:03+00:00",
+      "keywords": [
+        "生成AI",
+        "AI",
+        "端末"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "ユーバー、全世代が楽しめる・作って囲んで遊ぶ「AI×すごろく」を提供開始",
+      "url": "https://ict-enews.net/2026/12/22yuber-3/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-22T01:24:46+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "子ども向けプログラミング教室の97.0%が「3Dモデリング講座」に関心 =エクシード調べ=",
+      "url": "https://ict-enews.net/2026/12/22tfe-2/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-22T01:24:17+00:00",
+      "keywords": [
+        "プログラミング"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "ラグザス、プログラミングスクール「Ninja Code」でクリスマスキャンペーン開催",
+      "url": "https://ict-enews.net/2026/12/22ninjacode/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-22T01:23:02+00:00",
+      "keywords": [
+        "プログラミング"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "SHIFT AI、福岡市の4施設でシニア向け生成AI講座を実施",
+      "url": "https://ict-enews.net/2026/12/22shift-ai-2/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-22T01:22:34+00:00",
+      "keywords": [
+        "生成AI",
+        "AI"
+      ],
+      "status": "auto"
+    },
     {
       "title": "【AXIES2026】AI人材育成からフィジカルAI研究まで…東京大学×AIロボット協会×Wasabi",
       "url": "https://reseed.resemom.jp/article/2026/12/22/14846.html",
@@ -113,85 +194,6 @@
       "status": "auto"
     },
     {
-      "title": "日本広告制作協会、「生成AI活用ガイドライン」全44ページを公開",
-      "url": "https://ict-enews.net/2026/12/21oac/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-21T00:54:21+00:00",
-      "keywords": [
-        "生成AI",
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "単語帳学習×ローグライクゲームアプリ「ネオスタ」、Google Play でオープンテスト開始",
-      "url": "https://ict-enews.net/2026/12/21bric/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-21T00:53:09+00:00",
-      "keywords": [
-        "Google"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "障害福祉現場向けDXアプリ「AI支援さん」、販売代理店）の募集を開始",
-      "url": "https://ict-enews.net/2026/12/21papageno/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-21T00:52:56+00:00",
-      "keywords": [
-        "AI",
-        "DX"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "コミクス、 中小企業経営者向け「経営者のためのAI安全運用・業務活用実践教材」無料配布開始",
-      "url": "https://ict-enews.net/2026/12/21comix-2/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-21T00:52:06+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "スパトレ、AI英語学習「VerbSpark」にTOEIC L&R対策の「TOEIC講座」を新設",
-      "url": "https://ict-enews.net/2026/12/21sptr/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-21T00:50:31+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "スパトレ、AI英語学習「VerbSpark」に新形式TOEFL iBT対応の「TOEFL講座」新設",
-      "url": "https://ict-enews.net/2026/12/21sptr-2/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-21T00:50:21+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "うるる、「えんアルバム」にAIが園児の登場回数を自動集計する新機能「登場回数チェック」",
-      "url": "https://ict-enews.net/2026/12/21uluru/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-21T00:49:53+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
       "title": "生成AIの授業活用が3倍超に、首都圏の中学入試実施校を調査",
       "url": "https://edu.watch.impress.co.jp/docs/news/2166354.html",
       "source": "こどもとIT",
@@ -238,17 +240,6 @@
       "status": "auto"
     },
     {
-      "title": "デジタル教科書の形態判断、高校教員88.9%が「学校・教委」",
-      "url": "https://reseed.resemom.jp/article/2026/12/18/14816.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-12-18T00:15:03+00:00",
-      "keywords": [
-        "デジタル教科書"
-      ],
-      "status": "auto"
-    },
-    {
       "title": "子供と向き合う時間を増やす、VISHがICT導入による学童保育の効率化を紹介",
       "url": "https://edu.watch.impress.co.jp/docs/news/2165874.html",
       "source": "こどもとIT",
@@ -278,6 +269,17 @@
       "published": "2026-12-17T08:00:00+00:00",
       "keywords": [
         "プログラミング"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "小中学生が一番好きなのはゲーム、45.2％は好きなことを調べるためにAIを活用",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2165292.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-16T21:50:00+00:00",
+      "keywords": [
+        "AI"
       ],
       "status": "auto"
     }
