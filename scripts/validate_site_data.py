@@ -30,6 +30,33 @@ for p in sorted(DATA.glob("*.json")):
     except Exception as e:
         errors.append(f"{p.relative_to(ROOT)}: {e}")
 
+# Daily quiz: every displayed choice must have a nonempty explanation.
+try:
+    daily=json.loads((DATA/"quizzes.json").read_text(encoding="utf-8")).get("items",[])
+    if not daily:
+        errors.append("daily quiz: no items")
+    seen=set()
+    for q in daily:
+        qid=q.get("id")
+        if not qid or qid in seen:
+            errors.append(f"daily quiz: missing or duplicate ID {qid}")
+        seen.add(qid)
+        opts=q.get("options",[])
+        option_ids=[o[0] for o in opts]
+        if len(opts)!=4 or set(option_ids)!={"A","B","C","D"}:
+            errors.append(f"daily quiz: {qid} must have four unique choices")
+        if len({o[1].strip() for o in opts})!=4 or any(not o[1].strip() for o in opts):
+            errors.append(f"daily quiz: {qid} empty or duplicate choice")
+        if q.get("answer") not in option_ids:
+            errors.append(f"daily quiz: {qid} answer missing from choices")
+        reasons=q.get("rationales",{})
+        if set(reasons)!=set(option_ids) or any(not isinstance(r,str) or not r.strip() for r in reasons.values()):
+            errors.append(f"daily quiz: {qid} requires reasoning for every choice")
+        if q.get("explain") != reasons.get(q.get("answer")):
+            errors.append(f"daily quiz: {qid} correct reasoning mismatch")
+except Exception as e:
+    errors.append(f"daily quiz: {e}")
+
 # Content inventory: six-category structure and published local links
 content_path=DATA/"content-index.json"
 try:
