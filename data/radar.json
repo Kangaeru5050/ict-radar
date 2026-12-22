@@ -1,11 +1,67 @@
 {
-  "generated_at": "2026-12-21T15:18:49.060659+00:00",
+  "generated_at": "2026-12-22T00:34:32.559666+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "【AXIES2026】AI人材育成からフィジカルAI研究まで…東京大学×AIロボット協会×Wasabi",
+      "url": "https://reseed.resemom.jp/article/2026/12/22/14846.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-22T00:15:03+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "追手門学院大学のAIアドバイザー、1年生の約7割が利用",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2166709.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-21T23:00:00+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "三菱総研DCS、小中学校向け「ロボットプログラミング入門」無償出張授業　2027年度前期開催希望校を募集中",
+      "url": "https://www.kknews.co.jp/news/20261222o01",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-21T22:00:53+00:00",
+      "keywords": [
+        "プログラミング"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "教科書の形態、88.9%が「最終判断は学校・教育委員会」を希望〜Libryが高校教員323人に調査",
+      "url": "https://www.kknews.co.jp/news/20261222o04",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-21T22:00:43+00:00",
+      "keywords": [
+        "教育委員会"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "Google、学校や保護者にAI製品の管理機能を提供へ",
+      "url": "https://www.kknews.co.jp/news/20261222o03",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-21T22:00:04+00:00",
+      "keywords": [
+        "AI",
+        "Google"
+      ],
+      "status": "auto"
+    },
     {
       "title": "文科省、社会教育・PTAなど4分野で大臣表彰",
       "url": "https://reseed.resemom.jp/article/2026/12/21/14844.html",
@@ -159,17 +215,6 @@
       "status": "auto"
     },
     {
-      "title": "3省合同「キャリア教育推進連携シンポジウム」を1/26に開催 表彰式やAI時代の講演、後日YouTube配信も",
-      "url": "https://www.kknews.co.jp/news/20261220o02",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-20T01:00:47+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
       "title": "富士ソフト、教育データを活用した不登校支援モデルを検証",
       "url": "https://edu.watch.impress.co.jp/docs/news/2165965.html",
       "source": "こどもとIT",
@@ -233,52 +278,6 @@
       "published": "2026-12-17T08:00:00+00:00",
       "keywords": [
         "プログラミング"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "【AXIES2026】統合IDとデータ基盤を軸に、AI時代の大学ICT環境を再構築…大阪大学",
-      "url": "https://reseed.resemom.jp/article/2026/12/17/14808.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-12-17T03:45:03+00:00",
-      "keywords": [
-        "ICT",
-        "AI",
-        "データ"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "小中学生が一番好きなのはゲーム、45.2％は好きなことを調べるためにAIを活用",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2165292.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-16T21:50:00+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "手のひらサイズのロボットが教室に！ 無償プログラミング出張授業の開催校募集",
-      "url": "https://edu.watch.impress.co.jp/docs/news/event/2165115.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-15T23:00:00+00:00",
-      "keywords": [
-        "プログラミング"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "AIと教員の英作文評価を比較、金沢大学と桐原書店が検証",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2164509.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-15T01:25:00+00:00",
-      "keywords": [
-        "AI"
       ],
       "status": "auto"
     }
