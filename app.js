@@ -6,21 +6,34 @@ function japanDayNumber(){
   const p=Object.fromEntries(parts.map(x=>[x.type,x.value]));
   return Math.floor(Date.UTC(Number(p.year),Number(p.month)-1,Number(p.day))/86400000);
 }
-function quizOptionLabel(q,value){
-  const found=q.options.find(([v])=>v===value);
-  return found?found[1]:"";
+// 日付と問題IDで順序を決める。同じ日は再読込しても同じ順序。
+function shuffleDailyOptions(q,day){
+  let seed=2166136261;
+  for(const c of day+":"+q.id)seed=Math.imul(seed^c.charCodeAt(0),16777619)>>>0;
+  const next=()=>{seed=(seed+0x6D2B79F5)>>>0;let t=seed;t=Math.imul(t^(t>>>15),t|1);t^=t+Math.imul(t^(t>>>7),t|61);return ((t^(t>>>14))>>>0)/4294967296;}
+  const options=q.options.map(x=>[...x]);
+  for(let i=options.length-1;i>0;i--){const j=Math.floor(next()*(i+1));[options[i],options[j]]=[options[j],options[i]];}
+  return options;
 }
+let displayedOptions=[];
 function renderQuiz(){
   if(!quiz){box.innerHTML='<p class="quiz-loading">今日の問題を読み込んでいます…</p>';return}
-  box.innerHTML='<div class="quiz-meta"><span>'+quiz.type+'</span><span>'+quiz.category+'</span></div><p class="quiz-question">'+quiz.question+'</p><div class="quiz-options">'+quiz.options.map(([v,l])=>'<button class="quiz-option" data-value="'+v+'"><b>'+v+'.</b> '+l+'</button>').join("")+'</div>';
+  box.innerHTML='<div class="quiz-meta"><span>'+esc(quiz.type)+'</span><span>'+esc(quiz.category)+'</span></div><p class="quiz-question">'+esc(quiz.question)+'</p><div class="quiz-options">'+displayedOptions.map(([v,l],i)=>'<button class="quiz-option" data-value="'+esc(v)+'"><b>'+(i+1)+'.</b> '+esc(l)+'</button>').join("")+'</div>';
   box.querySelectorAll(".quiz-option").forEach(b=>b.addEventListener("click",()=>answerQuiz(b.dataset.value)));
 }
 function answerQuiz(value){
-  box.querySelectorAll(".quiz-option").forEach(b=>b.disabled=true);
+  if(box.querySelector(".quiz-result"))return;
   const ok=value===quiz.answer;
+  box.querySelectorAll(".quiz-option").forEach(b=>{
+    b.disabled=true;
+    if(b.dataset.value===quiz.answer){b.classList.add("quiz-correct");b.setAttribute("aria-label",b.textContent+"（正解）");}
+    if(b.dataset.value===value){b.classList.add("quiz-selected");b.setAttribute("aria-label",b.textContent+(ok?"（選択した正解）":"（選択した回答）"));}
+  });
+  const correctIndex=displayedOptions.findIndex(([v])=>v===quiz.answer);
   const result=document.createElement("div");
   result.className="quiz-result";
-  result.innerHTML='<strong>'+(ok?'その通りです。':'ここが今日の発見です。')+'</strong><p>答えは <b>'+quiz.answer+'「'+quizOptionLabel(quiz,quiz.answer)+'」</b>。</p><p>'+quiz.explain+'</p><p class="quiz-takeaway"><b>今日覚えること：</b>'+quiz.takeaway+'</p>';
+  result.setAttribute("aria-live","polite");
+  result.innerHTML='<strong>'+(ok?'正解です。':'ここが今日の発見です。')+'</strong><p>正解は <b>'+(correctIndex+1)+'「'+esc(displayedOptions[correctIndex][1])+'」</b>。</p><h3>選択肢ごとの解説</h3><ol class="quiz-rationales">'+displayedOptions.map(([v,l],i)=>'<li class="'+(v===quiz.answer?'is-correct':'is-incorrect')+'"><div class="quiz-reason-title"><b>'+(i+1)+'. '+esc(l)+'</b><span class="quiz-verdict">'+(v===quiz.answer?'正解':'不正解')+(v===value?'・あなたの回答':'')+'</span></div><p>'+esc(quiz.rationales?.[v]??(v===quiz.answer?quiz.explain:"この選択肢の説明は準備中です。"))+'</p></li>').join("")+'</ol><p class="quiz-takeaway"><b>今日覚えること：</b>'+esc(quiz.takeaway)+'</p>';
   box.appendChild(result);
 }
 async function loadDailyQuiz(){
@@ -30,7 +43,9 @@ async function loadDailyQuiz(){
     if(!res.ok)throw new Error("quiz data unavailable");
     const data=await res.json();
     if(!data.items?.length)throw new Error("quiz pool empty");
-    quiz=data.items[japanDayNumber()%data.items.length];
+    const day=japanDayNumber();
+    quiz=data.items[day%data.items.length];
+    displayedOptions=shuffleDailyOptions(quiz,day);
     renderQuiz();
   }catch(e){
     box.innerHTML='<p class="quiz-loading">今日の問題を読み込めませんでした。少し時間をおいて再読み込みしてください。</p>';
