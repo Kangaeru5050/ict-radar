@@ -1,11 +1,23 @@
 {
-  "generated_at": "2026-12-23T05:59:36.041804+00:00",
+  "generated_at": "2026-12-23T13:48:01.316053+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "次期学習指導要領を見据え、小中高一貫の「AIリテラシー検定」を実証",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2167345.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-23T08:00:00+00:00",
+      "keywords": [
+        "AI",
+        "学習指導要領"
+      ],
+      "status": "auto"
+    },
     {
       "title": "累計受験者18万人超、生成AIパスポートの公式書籍が重版",
       "url": "https://edu.watch.impress.co.jp/docs/knowledge/kodomoit-booklab/2167227.html",
@@ -264,17 +276,6 @@
       "keywords": [
         "AI",
         "Google"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "文科省、社会教育・PTAなど4分野で大臣表彰",
-      "url": "https://reseed.resemom.jp/article/2026/12/21/14844.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-12-21T09:45:03+00:00",
-      "keywords": [
-        "文科省"
       ],
       "status": "auto"
     }
