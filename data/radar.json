@@ -1,11 +1,36 @@
 {
-  "generated_at": "2026-12-23T13:48:01.316053+00:00",
+  "generated_at": "2026-12-23T22:55:51.881513+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "内田洋行、「教育委員会のための生成AI座談会 in 仙台 ～地域を越えてつながる、教育DXの実践とこれから～」を1/16にハイブリッド開催",
+      "url": "https://www.kknews.co.jp/news/20261224o01",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-23T22:00:54+00:00",
+      "keywords": [
+        "生成AI",
+        "AI",
+        "DX",
+        "教育委員会"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "ICT教育ニュース、サーバーメンテナンスのお知らせ",
+      "url": "https://ict-enews.net/2026/12/24icten-3/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-23T15:00:40+00:00",
+      "keywords": [
+        "ICT"
+      ],
+      "status": "auto"
+    },
     {
       "title": "次期学習指導要領を見据え、小中高一貫の「AIリテラシー検定」を実証",
       "url": "https://edu.watch.impress.co.jp/docs/news/2167345.html",
@@ -154,17 +179,6 @@
       "status": "auto"
     },
     {
-      "title": "サンワサプライ、iPadをノートPCのように使えるタッチパッド搭載のケース一体型キーボード発売",
-      "url": "https://ict-enews.net/2026/12/23sanwa-7/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-23T00:33:51+00:00",
-      "keywords": [
-        "iPad"
-      ],
-      "status": "auto"
-    },
-    {
       "title": "富士ソフト、5年連続で文科省の実証事業に採択 教育メタバースのデータ活用で不登校支援を検証",
       "url": "https://www.kknews.co.jp/news/20261223o03",
       "source": "教育家庭新聞 KKS Web",
@@ -186,17 +200,6 @@
         "生成AI",
         "AI",
         "校務"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "文部科学省、「国際バカロレア（IB）教育ウィンターセミナー」を1/30にオンラインで開催",
-      "url": "https://www.kknews.co.jp/news/20261223o02",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-22T22:00:07+00:00",
-      "keywords": [
-        "文部科学省"
       ],
       "status": "auto"
     },
@@ -246,36 +249,38 @@
       "status": "auto"
     },
     {
-      "title": "三菱総研DCS、小中学校向け「ロボットプログラミング入門」無償出張授業　2027年度前期開催希望校を募集中",
-      "url": "https://www.kknews.co.jp/news/20261222o01",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-21T22:00:53+00:00",
+      "title": "文科省、社会教育・PTAなど4分野で大臣表彰",
+      "url": "https://reseed.resemom.jp/article/2026/12/21/14844.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-21T09:45:03+00:00",
       "keywords": [
-        "プログラミング"
+        "文科省"
       ],
       "status": "auto"
     },
     {
-      "title": "教科書の形態、88.9%が「最終判断は学校・教育委員会」を希望〜Libryが高校教員323人に調査",
-      "url": "https://www.kknews.co.jp/news/20261222o04",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-21T22:00:43+00:00",
+      "title": "【AXIES2026】生成AI時代の大学ICT基盤を議論…日本マイクロソフト",
+      "url": "https://reseed.resemom.jp/article/2026/12/21/14843.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-21T09:15:03+00:00",
       "keywords": [
-        "教育委員会"
+        "ICT",
+        "生成AI",
+        "AI"
       ],
       "status": "auto"
     },
     {
-      "title": "Google、学校や保護者にAI製品の管理機能を提供へ",
-      "url": "https://www.kknews.co.jp/news/20261222o03",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-21T22:00:04+00:00",
+      "title": "【AXIES2026】AIエージェントの全学活用へ、鍵を握るデータ基盤の整備…東北大学",
+      "url": "https://reseed.resemom.jp/article/2026/12/21/14838.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-21T03:15:08+00:00",
       "keywords": [
         "AI",
-        "Google"
+        "データ"
       ],
       "status": "auto"
     }
