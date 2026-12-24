@@ -1,11 +1,45 @@
 {
-  "generated_at": "2026-12-24T13:52:10.079252+00:00",
+  "generated_at": "2026-12-24T22:54:12.698644+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "『東大教授が教えるAI時代の勉強法　高校生の未来をひらく最強の学び方』山内祐平／著",
+      "url": "https://www.kknews.co.jp/post_library/261214_7i",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-24T22:00:47+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "生成AIは「道具」か「相談相手」か――生成AIへの依存傾向を測る日本語版尺度を開発〜関西大などの国際研究チーム",
+      "url": "https://www.kknews.co.jp/news/20261225o04",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-24T22:00:35+00:00",
+      "keywords": [
+        "生成AI",
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "中教審が次期学習指導要領の改訂を答申、小学校に「情報の領域」導入へ　中学校に「情報・技術科」を新設",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2167891.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-24T21:30:00+00:00",
+      "keywords": [
+        "学習指導要領"
+      ],
+      "status": "auto"
+    },
     {
       "title": "関西大学、生成AIは「道具」か「相談相手」か。生成AIへの依存傾向を測定する日本語版尺度を開発",
       "url": "https://ict-enews.net/2026/12/24kansai-u-4/",
@@ -157,31 +191,6 @@
       "status": "auto"
     },
     {
-      "title": "富士ソフト、5年連続で文科省の実証事業に採択 教育メタバースのデータ活用で不登校支援を検証",
-      "url": "https://www.kknews.co.jp/news/20261223o03",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-22T22:00:29+00:00",
-      "keywords": [
-        "文科省",
-        "データ"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "首都圏の中学入試実施校、授業での生成AI活用が72％に 4年間で3倍超、校務活用は86.7％〜ONETES調査から",
-      "url": "https://www.kknews.co.jp/news/20261223o01",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-22T22:00:11+00:00",
-      "keywords": [
-        "生成AI",
-        "AI",
-        "校務"
-      ],
-      "status": "auto"
-    },
-    {
       "title": "AI時代の学生評価、見直し方向性を提示…OECD",
       "url": "https://reseed.resemom.jp/article/2026/12/22/14853.html",
       "source": "ReseEd",
@@ -273,18 +282,6 @@
         "教育委員会",
         "iPad",
         "Windows"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "生成AIの授業活用が3倍超に、首都圏の中学入試実施校を調査",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2166354.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-20T23:30:00+00:00",
-      "keywords": [
-        "生成AI",
-        "AI"
       ],
       "status": "auto"
     }
