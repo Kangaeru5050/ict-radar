@@ -1,11 +1,90 @@
 {
-  "generated_at": "2026-12-24T06:03:05.376869+00:00",
+  "generated_at": "2026-12-24T13:52:10.079252+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "関西大学、生成AIは「道具」か「相談相手」か。生成AIへの依存傾向を測定する日本語版尺度を開発",
+      "url": "https://ict-enews.net/2026/12/24kansai-u-4/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-24T06:07:35+00:00",
+      "keywords": [
+        "生成AI",
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "日本工学院、第1回「U25 AIイマジネーションコンテスト」開催",
+      "url": "https://ict-enews.net/2026/12/24neec-2/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-24T06:06:16+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "翻訳の専門校「フェロー・アカデミー」、「AI時代の翻訳力講座～AIがあるのに、なぜ翻訳を学ぶのか～」開講",
+      "url": "https://ict-enews.net/2026/12/24fellow-academy/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-24T06:05:53+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "教員業績管理のMicrosoft 365版にScopus・SciVal連携、論文指標を自動で付加・更新",
+      "url": "https://ict-enews.net/2026/12/24mediafusion-2/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-24T06:04:46+00:00",
+      "keywords": [
+        "Microsoft"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "PeopleX AI面接、AI面接官が「ケース面接」を行う新機能の提供開始",
+      "url": "https://ict-enews.net/2026/12/24peoplex/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-24T06:04:07+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "リスクモンスター、「セミナー講師動画シリーズ」でWebセキュリティやSNS活用など学べる16コース提供開始",
+      "url": "https://ict-enews.net/2026/12/24riskmonster-2/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-24T06:03:47+00:00",
+      "keywords": [
+        "セキュリティ"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "資格の学校TAC、AI・DX時代の必須資格「G検定」試験対策講座の割引キャンペーン実施",
+      "url": "https://ict-enews.net/2026/12/24tac-16/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-24T06:03:34+00:00",
+      "keywords": [
+        "AI",
+        "DX"
+      ],
+      "status": "auto"
+    },
     {
       "title": "チエル、クラウド型語学学習プラットフォームCaLabo MXを刷新し2027年3月に提供開始",
       "url": "https://edu.watch.impress.co.jp/docs/news/2167598.html",
@@ -74,118 +153,6 @@
       "published": "2026-12-23T02:45:02+00:00",
       "keywords": [
         "ICT"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "「こんな道具があったら」を形に。グラフィックデザイナーがAIとつくる無料Webツール集「nextform LABORATORY」",
-      "url": "https://ict-enews.net/zoomin/23nextform-laboratory/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-23T01:07:28+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "Polimill、自治体向け生成AI「QommonsAI」の活用研修を京都府福知山市で実施",
-      "url": "https://ict-enews.net/2026/12/23polimill-4/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-23T00:38:56+00:00",
-      "keywords": [
-        "生成AI",
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "【AI時代の教育調査】保護者の約8割「必要な能力は変わる」= NEXER Groupとアイエスエイ調べ=",
-      "url": "https://ict-enews.net/2026/12/23nexer-5/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-23T00:38:43+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "学習塾・個別指導塾10社のAI回答を調査、「学年・目的」20問では？「費用・時期・講習」20問では？=プレティアジャパン調べ=",
-      "url": "https://ict-enews.net/2026/12/23plateer/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-23T00:38:21+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "滋賀大学、「データサイエンスみらい創造館完成披露式典」と「データサイエンス・キャリアフォーラム」1月開催",
-      "url": "https://ict-enews.net/2026/12/23shiga-u/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-23T00:37:45+00:00",
-      "keywords": [
-        "データ"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "一橋大学国際教育交流センター・AJALT・AIサプリ、日本語学習効果を検証する研究を開始",
-      "url": "https://ict-enews.net/2026/12/23aisapuri/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-23T00:37:27+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "追手門学院大学、多機能型AIアドバイザー「OIDAI＋」半年で4592人が利用",
-      "url": "https://ict-enews.net/2026/12/23otemon-2/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-23T00:37:10+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "NTTドコモ、創作絵画コンクールとプログラミングコンテストの受賞者が決定",
-      "url": "https://ict-enews.net/2026/12/23docomo-6/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-23T00:36:11+00:00",
-      "keywords": [
-        "プログラミング"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "広島工業大学、広島県委託事業／AI・データサイエンスに係る公開講座2月13日・20日開催",
-      "url": "https://ict-enews.net/2026/12/23it-hiroshima/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-23T00:35:39+00:00",
-      "keywords": [
-        "AI",
-        "データ"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "TAC、国際セキュリティ資格「CompTIA CySA+（CS0-003）」Web模擬試験10%OFFキャンペーン実施",
-      "url": "https://ict-enews.net/2026/12/23tac-13/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-23T00:35:19+00:00",
-      "keywords": [
-        "セキュリティ"
       ],
       "status": "auto"
     },
@@ -278,6 +245,44 @@
       "published": "2026-12-21T09:15:03+00:00",
       "keywords": [
         "ICT",
+        "生成AI",
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "【AXIES2026】AIエージェントの全学活用へ、鍵を握るデータ基盤の整備…東北大学",
+      "url": "https://reseed.resemom.jp/article/2026/12/21/14838.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-21T03:15:08+00:00",
+      "keywords": [
+        "AI",
+        "データ"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "iPadでWindows校務環境を実現…瀬戸市教育委員会の試み",
+      "url": "https://reseed.resemom.jp/article/2026/12/21/14836.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-21T01:45:02+00:00",
+      "keywords": [
+        "校務",
+        "教育委員会",
+        "iPad",
+        "Windows"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "生成AIの授業活用が3倍超に、首都圏の中学入試実施校を調査",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2166354.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-20T23:30:00+00:00",
+      "keywords": [
         "生成AI",
         "AI"
       ],
