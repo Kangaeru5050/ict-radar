@@ -1,11 +1,33 @@
 {
-  "generated_at": "2026-12-23T22:55:51.881513+00:00",
+  "generated_at": "2026-12-24T06:03:05.376869+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "チエル、クラウド型語学学習プラットフォームCaLabo MXを刷新し2027年3月に提供開始",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2167598.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-24T06:00:00+00:00",
+      "keywords": [
+        "クラウド"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "小中高向けAIリテラシー検定、学校で先行実証開始…無料モニター校募集",
+      "url": "https://reseed.resemom.jp/article/2026/12/24/14867.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-24T01:15:06+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
     {
       "title": "内田洋行、「教育委員会のための生成AI座談会 in 仙台 ～地域を越えてつながる、教育DXの実践とこれから～」を1/16にハイブリッド開催",
       "url": "https://www.kknews.co.jp/news/20261224o01",
@@ -17,17 +39,6 @@
         "AI",
         "DX",
         "教育委員会"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "ICT教育ニュース、サーバーメンテナンスのお知らせ",
-      "url": "https://ict-enews.net/2026/12/24icten-3/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-23T15:00:40+00:00",
-      "keywords": [
-        "ICT"
       ],
       "status": "auto"
     },
@@ -269,18 +280,6 @@
         "ICT",
         "生成AI",
         "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "【AXIES2026】AIエージェントの全学活用へ、鍵を握るデータ基盤の整備…東北大学",
-      "url": "https://reseed.resemom.jp/article/2026/12/21/14838.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-12-21T03:15:08+00:00",
-      "keywords": [
-        "AI",
-        "データ"
       ],
       "status": "auto"
     }
