@@ -1,11 +1,22 @@
 {
-  "generated_at": "2026-12-25T13:45:38.705301+00:00",
+  "generated_at": "2026-12-25T22:54:18.617172+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "「教育情報セキュリティポリシーに関するガイドライン」（改訂案）に関する意見募集開始　締切1/7",
+      "url": "https://www.kknews.co.jp/news/1225pabkome",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-25T22:00:47+00:00",
+      "keywords": [
+        "セキュリティ"
+      ],
+      "status": "auto"
+    },
     {
       "title": "大学・学部の新設や定員増を原則抑制へ…文科省",
       "url": "https://reseed.resemom.jp/article/2026/12/25/14885.html",
@@ -265,17 +276,6 @@
       "keywords": [
         "生成AI",
         "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "プロとしてのICT支援員のあるべき姿とは…Teacher’s［Shift］",
-      "url": "https://reseed.resemom.jp/article/2026/12/23/14859.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-12-23T02:45:02+00:00",
-      "keywords": [
-        "ICT"
       ],
       "status": "auto"
     }
