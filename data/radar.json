@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:01:24.007220+00:00",
+  "generated_at": "2026-12-26T21:49:30.335545+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
@@ -242,6 +242,18 @@
       "status": "auto"
     },
     {
+      "title": "生成AIは「道具」か「相談相手」か――生成AIへの依存傾向を測る日本語版尺度を開発〜関西大などの国際研究チーム",
+      "url": "https://www.kknews.co.jp/news/20261225o04",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-24T22:00:35+00:00",
+      "keywords": [
+        "生成AI",
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
       "title": "中教審が次期学習指導要領の改訂を答申、小学校に「情報の領域」導入へ　中学校に「情報・技術科」を新設",
       "url": "https://edu.watch.impress.co.jp/docs/news/2167891.html",
       "source": "こどもとIT",
@@ -260,17 +272,6 @@
       "published": "2026-12-24T06:00:00+00:00",
       "keywords": [
         "クラウド"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "小中高向けAIリテラシー検定、学校で先行実証開始…無料モニター校募集",
-      "url": "https://reseed.resemom.jp/article/2026/12/24/14867.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-12-24T01:15:06+00:00",
-      "keywords": [
-        "AI"
       ],
       "status": "auto"
     }
