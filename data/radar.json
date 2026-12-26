@@ -1,11 +1,56 @@
 {
-  "generated_at": "2026-12-25T22:54:18.617172+00:00",
+  "generated_at": "2026-12-26T05:52:17.062941+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "探究学習を進路選択へ、AI時代のキャリア教育学ぶ教員向けイベントを1/23に開催〜キャリア教育総研",
+      "url": "https://www.kknews.co.jp/news/20261226o02",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-26T01:00:58+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "探究学習の質を高める情報収集指導のあり方とは～11月開催 「AI時代の『デジタル×図書館』活用術フォーラム」より",
+      "url": "https://www.kknews.co.jp/post_library/261224_yt01-2",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-26T01:00:34+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "OCC、AI時代の教育を考えるフォーラムを1/11にハイブリッド開催",
+      "url": "https://www.kknews.co.jp/news/20261226o03",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-26T01:00:20+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "高校情報科教員向けセミナー 「共通テスト『情報Ⅰ』振り返りと次年度対策 ―『プログラミング』『データの活用』指導のデザイン」2/6開催〜大修館書店",
+      "url": "https://www.kknews.co.jp/news/20261226o01",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-26T01:00:02+00:00",
+      "keywords": [
+        "プログラミング",
+        "データ"
+      ],
+      "status": "auto"
+    },
     {
       "title": "「教育情報セキュリティポリシーに関するガイドライン」（改訂案）に関する意見募集開始　締切1/7",
       "url": "https://www.kknews.co.jp/news/1225pabkome",
@@ -197,18 +242,6 @@
       "status": "auto"
     },
     {
-      "title": "生成AIは「道具」か「相談相手」か――生成AIへの依存傾向を測る日本語版尺度を開発〜関西大などの国際研究チーム",
-      "url": "https://www.kknews.co.jp/news/20261225o04",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-24T22:00:35+00:00",
-      "keywords": [
-        "生成AI",
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
       "title": "中教審が次期学習指導要領の改訂を答申、小学校に「情報の領域」導入へ　中学校に「情報・技術科」を新設",
       "url": "https://edu.watch.impress.co.jp/docs/news/2167891.html",
       "source": "こどもとIT",
@@ -237,44 +270,6 @@
       "source_id": "reseed",
       "published": "2026-12-24T01:15:06+00:00",
       "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "内田洋行、「教育委員会のための生成AI座談会 in 仙台 ～地域を越えてつながる、教育DXの実践とこれから～」を1/16にハイブリッド開催",
-      "url": "https://www.kknews.co.jp/news/20261224o01",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-23T22:00:54+00:00",
-      "keywords": [
-        "生成AI",
-        "AI",
-        "DX",
-        "教育委員会"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "次期学習指導要領を見据え、小中高一貫の「AIリテラシー検定」を実証",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2167345.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-23T08:00:00+00:00",
-      "keywords": [
-        "AI",
-        "学習指導要領"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "累計受験者18万人超、生成AIパスポートの公式書籍が重版",
-      "url": "https://edu.watch.impress.co.jp/docs/knowledge/kodomoit-booklab/2167227.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-23T03:03:00+00:00",
-      "keywords": [
-        "生成AI",
         "AI"
       ],
       "status": "auto"
