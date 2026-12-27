@@ -1,11 +1,33 @@
 {
-  "generated_at": "2026-12-26T21:49:30.335545+00:00",
+  "generated_at": "2026-12-27T05:44:37.344932+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "チエル、学校向けGoogle Workspace管理ツール新版「Ver.4.3」を2027年2月に提供開始　年度更新の作業を支援",
+      "url": "https://www.kknews.co.jp/news/20261227o01",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-27T01:00:39+00:00",
+      "keywords": [
+        "Google"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "エプソン、体験イベント「Epson Value Creation Fair 2026」1/18〜29に開催 高速印刷や授業活用を提案",
+      "url": "https://www.kknews.co.jp/news/20261227o02",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-27T01:00:11+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
     {
       "title": "探究学習を進路選択へ、AI時代のキャリア教育学ぶ教員向けイベントを1/23に開催〜キャリア教育総研",
       "url": "https://www.kknews.co.jp/news/20261226o02",
@@ -226,29 +248,6 @@
       "source_id": "kodomo-it",
       "published": "2026-12-24T23:00:00+00:00",
       "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "『東大教授が教えるAI時代の勉強法　高校生の未来をひらく最強の学び方』山内祐平／著",
-      "url": "https://www.kknews.co.jp/post_library/261214_7i",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-24T22:00:47+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "生成AIは「道具」か「相談相手」か――生成AIへの依存傾向を測る日本語版尺度を開発〜関西大などの国際研究チーム",
-      "url": "https://www.kknews.co.jp/news/20261225o04",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-24T22:00:35+00:00",
-      "keywords": [
-        "生成AI",
         "AI"
       ],
       "status": "auto"
