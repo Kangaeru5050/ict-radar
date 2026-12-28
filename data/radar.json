@@ -1,11 +1,215 @@
 {
-  "generated_at": "2026-12-27T22:15:56.909325+00:00",
+  "generated_at": "2026-12-28T06:31:40.050365+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
-    "successful_sources": 4,
-    "failed_sources": 0
+    "successful_sources": 3,
+    "failed_sources": 1
   },
   "items": [
+    {
+      "title": "生徒がAIに教え、AIの回答をデータで検証　鳳凰高校が研究授業を公開",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2168371.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-28T06:00:00+00:00",
+      "keywords": [
+        "AI",
+        "データ"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "大阪市公立校17万人へ新学習基盤、AI活用で教員を支援",
+      "url": "https://reseed.resemom.jp/article/2026/12/28/14900.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-28T05:45:03+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "生成AI活用や教育DXを議論、内田洋行が1/16座談会",
+      "url": "https://reseed.resemom.jp/article/2026/12/28/14899.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-28T05:15:03+00:00",
+      "keywords": [
+        "生成AI",
+        "AI",
+        "DX"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "Google Cloud、大学・研究機関の活用事例集を無料公開",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2168298.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-28T03:03:00+00:00",
+      "keywords": [
+        "Google"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "過去最大の文科省予算案・教職課程の憲法学修…文科相12/25会見",
+      "url": "https://reseed.resemom.jp/article/2026/12/28/14894.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-28T02:45:03+00:00",
+      "keywords": [
+        "文科省"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "【図工でつながる社会】「いヌードル」はAIに伝わらない…言葉と絵で表現を深める図工授業",
+      "url": "https://reseed.resemom.jp/article/2026/12/28/14893.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-28T02:15:03+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "AI時代の「確かな知識」と各教科の方向性…次期学習指導要領",
+      "url": "https://reseed.resemom.jp/article/2026/12/28/14892.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-28T01:45:02+00:00",
+      "keywords": [
+        "AI",
+        "学習指導要領"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "ICT教育ニュース、2026年読まれたニュース・記事 Best30",
+      "url": "https://ict-enews.net/2026/12/28icten/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-28T01:09:27+00:00",
+      "keywords": [
+        "ICT"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "「勉強しなさい」の代わりに、柴犬が「一緒に始めよう」――4人の子の父である理学療法士が作った、家庭学習の“始める・戻る”を支えるアプリ「いっしょにAIコーチ」",
+      "url": "https://ict-enews.net/zoomin/28aicoach/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-28T01:08:47+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "鳳凰高等学校、Google Geminiを活用した職員研修でゲーム教材を開発",
+      "url": "https://ict-enews.net/2026/12/28hooh/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-28T01:05:29+00:00",
+      "keywords": [
+        "Google"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "日本教育DX推進協会、歴代GPTの回答に関する研究サイト「GPT Evolution Archive」公開",
+      "url": "https://ict-enews.net/2026/12/28jedpa/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-28T01:05:04+00:00",
+      "keywords": [
+        "DX"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "トドオナダ、広報PR担当者向け「AI時代の広報PR戦略-戦略・スキーム編-」1月8日開催",
+      "url": "https://ict-enews.net/2026/12/28todo-o-nada/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-28T01:04:33+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "ビズアップ総研、「探す・作る・伝える」をAIで効率化 1月のトレンドセミナー3講座",
+      "url": "https://ict-enews.net/2026/12/28bmc-net/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-28T01:04:05+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "ラーニングシステム、レゴエデュケーションCS&AIの学習指導要領対応資料を公開",
+      "url": "https://ict-enews.net/2026/12/28learningsystems/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-28T01:03:32+00:00",
+      "keywords": [
+        "AI",
+        "学習指導要領"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "次期学習指導要領で「総合的な探究の時間」はどう変わるのか レポート公開",
+      "url": "https://ict-enews.net/2026/12/28qareer/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-28T01:03:21+00:00",
+      "keywords": [
+        "学習指導要領"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "東京都、都立学校の小テストでCBT活用を推進、定期考査や入試の実施も検討",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2168363.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-28T01:00:00+00:00",
+      "keywords": [
+        "CBT"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "文科省、2027年度予算8兆595億円…高校改革1,004億円",
+      "url": "https://reseed.resemom.jp/article/2026/12/28/14889.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-28T00:33:50+00:00",
+      "keywords": [
+        "文科省"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "文部科学省、令和9年度予算で過去最大の8兆円超　高校教育改革とAI活用に重点",
+      "url": "https://edu.watch.impress.co.jp/docs/news/2168308.html",
+      "source": "こどもとIT",
+      "source_id": "kodomo-it",
+      "published": "2026-12-27T23:00:00+00:00",
+      "keywords": [
+        "AI",
+        "文部科学省"
+      ],
+      "status": "auto"
+    },
     {
       "title": "中教審、答申「次期学習指導要領等の在り方及びその実現を支える方策等について」「多様な専門性を有する質の高い教職員集団の形成を加速するための方策について」を文科相に手交",
       "url": "https://www.kknews.co.jp/news/1225n01",
@@ -71,208 +275,6 @@
       "published": "2026-12-25T07:45:03+00:00",
       "keywords": [
         "文科省"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "最大15％の時数調整で「余白」創出…次期学習指導要領",
-      "url": "https://reseed.resemom.jp/article/2026/12/25/14878.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-12-25T02:15:03+00:00",
-      "keywords": [
-        "学習指導要領"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "長崎大学教育学部附属中学校、授業にAVITAの「アバトレ」シリーズのAIロープレを導入",
-      "url": "https://ict-enews.net/2026/12/25avita/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-25T02:04:43+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "アタム、「小中学生の生成AI利用のデメリットに関する意識調査」を実施",
-      "url": "https://ict-enews.net/2026/12/25atam-academy-2/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-25T02:03:58+00:00",
-      "keywords": [
-        "生成AI",
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "岡山大学、「第19回 Tableau大学ユーザー会」でAI統合型BIダッシュボード構築事例発表",
-      "url": "https://ict-enews.net/2026/12/25okayama-u-5/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-25T02:03:07+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "dott、「就活指導×AIの課題、AI STUDIOが解決します。」1月15日開催",
-      "url": "https://ict-enews.net/2026/12/25thedott/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-25T02:01:36+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "トドオナダ、広報・PR担当者に向け「プレスリリースがAIの学習データに残る条件とは」1月開催",
-      "url": "https://ict-enews.net/2026/12/25todo/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-25T02:01:20+00:00",
-      "keywords": [
-        "AI",
-        "データ"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "チエル、クラウド型語学学習プラットフォーム「CaLabo MX」がメジャーバージョンアップ",
-      "url": "https://ict-enews.net/2026/12/25chieru-9/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-25T02:01:05+00:00",
-      "keywords": [
-        "クラウド"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "ARENA、大学教員向け、課題文から採点基準案をAIで作る無料ページを公開",
-      "url": "https://ict-enews.net/2026/12/25arena/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-25T02:00:49+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "松尾研究所、学生向け「AIクオンツトレード講座」2027年2月から開講",
-      "url": "https://ict-enews.net/2026/12/25matsuo-institute/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-25T01:58:28+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "トリガー、合格体験者インタビュー「AI-Bouの深掘りが、入試で一番役に立ちました！」",
-      "url": "https://ict-enews.net/2026/12/25trigger-x/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-25T01:58:01+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "フロレンティナ、無料の「AI研修」初級コース全30本にレッスン動画を追加",
-      "url": "https://ict-enews.net/2026/12/25florentyna/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-25T01:57:46+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "中教審、次期学習指導要領を答申…2030年度から順次実施",
-      "url": "https://reseed.resemom.jp/article/2026/12/25/14876.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-12-25T01:15:03+00:00",
-      "keywords": [
-        "学習指導要領"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "生成AIを利用する小中学生の保護者に調査、84.7％が試行錯誤の減少を実感",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2167889.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-25T01:00:00+00:00",
-      "keywords": [
-        "生成AI",
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "Gemini Taskで始める親子の成長ジャーナリング　子供の「できた！」を未来につなげよう！【【連載】EducAItion Times】",
-      "url": "https://edu.watch.impress.co.jp/docs/serial/educaition-times/2166342.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-24T23:00:00+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "中教審が次期学習指導要領の改訂を答申、小学校に「情報の領域」導入へ　中学校に「情報・技術科」を新設",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2167891.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-24T21:30:00+00:00",
-      "keywords": [
-        "学習指導要領"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "チエル、クラウド型語学学習プラットフォームCaLabo MXを刷新し2027年3月に提供開始",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2167598.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-24T06:00:00+00:00",
-      "keywords": [
-        "クラウド"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "小中高向けAIリテラシー検定、学校で先行実証開始…無料モニター校募集",
-      "url": "https://reseed.resemom.jp/article/2026/12/24/14867.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-12-24T01:15:06+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "次期学習指導要領を見据え、小中高一貫の「AIリテラシー検定」を実証",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2167345.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-23T08:00:00+00:00",
-      "keywords": [
-        "AI",
-        "学習指導要領"
       ],
       "status": "auto"
     }
