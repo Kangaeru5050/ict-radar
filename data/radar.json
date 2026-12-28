@@ -1,11 +1,44 @@
 {
-  "generated_at": "2026-12-28T06:31:40.050365+00:00",
+  "generated_at": "2026-12-28T22:27:29.982197+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
-    "successful_sources": 3,
-    "failed_sources": 1
+    "successful_sources": 4,
+    "failed_sources": 0
   },
   "items": [
+    {
+      "title": "文部科学省「令和8年度サキドリフォーラム」を2/19にオンライン開催　調整授業時数制度の活用事例を共有",
+      "url": "https://www.kknews.co.jp/news/20261229o04",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-28T22:00:54+00:00",
+      "keywords": [
+        "文部科学省"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "文部科学省、「理科」「理数科」の参考資料集を公表",
+      "url": "https://www.kknews.co.jp/news/20261229o03",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-28T22:00:50+00:00",
+      "keywords": [
+        "文部科学省"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "中教審・教育振興基本計画部会、第5期教育振興基本計画の策定に向け、AI時代の学びと公教育の役割を議論",
+      "url": "https://www.kknews.co.jp/news/1229n01",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-28T22:00:11+00:00",
+      "keywords": [
+        "AI"
+      ],
+      "status": "auto"
+    },
     {
       "title": "生徒がAIに教え、AIの回答をデータで検証　鳳凰高校が研究授業を公開",
       "url": "https://edu.watch.impress.co.jp/docs/news/2168371.html",
@@ -242,39 +275,6 @@
         "生成AI",
         "AI",
         "文部科学省"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "チエル、学校向けGoogle Workspace管理ツール新版「Ver.4.3」を2027年2月に提供開始　年度更新の作業を支援",
-      "url": "https://www.kknews.co.jp/news/20261227o01",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-27T01:00:39+00:00",
-      "keywords": [
-        "Google"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "エプソン、体験イベント「Epson Value Creation Fair 2026」1/18〜29に開催 高速印刷や授業活用を提案",
-      "url": "https://www.kknews.co.jp/news/20261227o02",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-27T01:00:11+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "大学・学部の新設や定員増を原則抑制へ…文科省",
-      "url": "https://reseed.resemom.jp/article/2026/12/25/14885.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-12-25T07:45:03+00:00",
-      "keywords": [
-        "文科省"
       ],
       "status": "auto"
     }
