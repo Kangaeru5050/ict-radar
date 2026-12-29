@@ -1,11 +1,34 @@
 {
-  "generated_at": "2026-12-28T22:27:29.982197+00:00",
+  "generated_at": "2026-12-29T07:05:55.408144+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "【年末年始まとめ読み】2026年の「生成AI」を振り返る…問われる「どう学ぶか」",
+      "url": "https://reseed.resemom.jp/article/2026/12/29/14904.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-29T01:15:03+00:00",
+      "keywords": [
+        "生成AI",
+        "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "「TDXラジオ」Teacher’s ［Shift］File.299  敬和学園高等学校 教務主任 青栁 希望 先生（前編）",
+      "url": "https://ict-enews.net/movie/29tdxradio-4/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-28T23:00:36+00:00",
+      "keywords": [
+        "DX"
+      ],
+      "status": "auto"
+    },
     {
       "title": "文部科学省「令和8年度サキドリフォーラム」を2/19にオンライン開催　調整授業時数制度の活用事例を共有",
       "url": "https://www.kknews.co.jp/news/20261229o04",
@@ -36,6 +59,17 @@
       "published": "2026-12-28T22:00:11+00:00",
       "keywords": [
         "AI"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "「TDXラジオ」Teacher’s ［Shift］File.299  敬和学園高等学校 教務主任 青栁 希望 先生（前編）を公開",
+      "url": "https://ict-enews.net/2026/12/28tdxradio-10/",
+      "source": "ICT教育ニュース",
+      "source_id": "ict-enews",
+      "published": "2026-12-28T10:00:33+00:00",
+      "keywords": [
+        "DX"
       ],
       "status": "auto"
     },
@@ -238,41 +272,6 @@
       "source_id": "kodomo-it",
       "published": "2026-12-27T23:00:00+00:00",
       "keywords": [
-        "AI",
-        "文部科学省"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "中教審、答申「次期学習指導要領等の在り方及びその実現を支える方策等について」「多様な専門性を有する質の高い教職員集団の形成を加速するための方策について」を文科相に手交",
-      "url": "https://www.kknews.co.jp/news/1225n01",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-27T22:01:30+00:00",
-      "keywords": [
-        "学習指導要領"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "AI×想像⼒でオリジナルキャラクターを創造「U25 AIイマジネーショ ンコンテスト」初開催〜⽇本⼯学院",
-      "url": "https://www.kknews.co.jp/news/20261228o04",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-27T22:00:55+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "文部科学省、生成AIガイドライン（改定素案）を公表　事業者向けや教科ごとの留意点も明記",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2168364.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-27T21:30:00+00:00",
-      "keywords": [
-        "生成AI",
         "AI",
         "文部科学省"
       ],
