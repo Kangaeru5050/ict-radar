@@ -1,11 +1,23 @@
 {
-  "generated_at": "2026-12-29T19:57:15.989920+00:00",
+  "generated_at": "2026-12-30T06:24:47.580415+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "【年末年始まとめ読み】2026年の「大学DX」を振り返る…AI前提の基盤づくりへ",
+      "url": "https://reseed.resemom.jp/article/2026/12/30/14906.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-30T01:15:03+00:00",
+      "keywords": [
+        "AI",
+        "DX"
+      ],
+      "status": "auto"
+    },
     {
       "title": "【AI時代の教育】AIに聞けば答えが出る時代、 学校で学ぶ意味は何か",
       "url": "https://reseed.resemom.jp/article/2026/12/29/14905.html",
@@ -262,17 +274,6 @@
       "published": "2026-12-28T01:00:00+00:00",
       "keywords": [
         "CBT"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "文科省、2027年度予算8兆595億円…高校改革1,004億円",
-      "url": "https://reseed.resemom.jp/article/2026/12/28/14889.html",
-      "source": "ReseEd",
-      "source_id": "reseed",
-      "published": "2026-12-28T00:33:50+00:00",
-      "keywords": [
-        "文科省"
       ],
       "status": "auto"
     }
