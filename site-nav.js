@@ -29,4 +29,10 @@
     globalNav.append(link);
   });
   header.append(globalNav);
+  if(page!=='first.html'){
+    const quick=document.createElement('a');
+    quick.href='first.html#now';
+    quick.textContent='授業中の初動';
+    pageNav.prepend(quick);
+  }
 })();

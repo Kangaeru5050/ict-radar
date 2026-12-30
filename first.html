@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>初任者の半年間と教室での初動 | ICT RADAR</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+#course{max-width:850px;margin:auto;padding:20px 16px 80px;line-height:1.85;overflow-wrap:anywhere}
+#course :is(section,article,details){scroll-margin-top:125px}
+#course h1{font-size:clamp(26px,5vw,42px);line-height:1.4}
+#course h2{font-size:24px;margin:36px 0 12px}
+#course h3{font-size:19px;margin:0}
+#course a{color:#095674;text-decoration:underline;text-underline-offset:4px}
+#course article,#course details{background:white;border:1px solid #b7d1d3;padding:18px;border-radius:14px;margin:12px 0}
+#course summary{cursor:pointer;font-weight:bold;padding:8px 0}
+#course .steps{background:#e3f5ee;padding:16px 24px 16px 40px;border-radius:16px}
+#course button{font:inherit;background:white;color:#16475a;border:1px solid #387889;border-radius:10px;display:block;padding:12px;margin:8px 0;text-align:left;width:100%;cursor:pointer}
+#course button[aria-pressed=true]{background:#154d60;color:white}
+#course [role=status]:not(:empty){border-left:5px solid #138275;padding:12px;background:#edf8f6}
+#course :focus-visible{outline:3px solid #b25900;outline-offset:3px}
+</style></head><body>
+<header class="site-header"><a class="brand" href="index.html">ICT RADAR</a><nav><a href="#now">授業中</a><a href="#months">半年の道順</a><a href="#practice">演習</a><a href="#report">報告例</a></nav></header>
+<main id="course">
+<p class="eyebrow">FIELD / CAREER</p><h1>「先生、つながりません」<br>最初に何を聞きますか？</h1>
+<p>「何をしようとして、どの画面で止まったの？」から始めます。半年後の目標は、原因が分からないときにも、確認できた範囲を自分の言葉で伝えられることです。</p>
+<a href="#months">初めての勤務から半年の道順へ ↓</a>
+<section id="now"><h2>授業中の最初の確認</h2>
+<p><strong>紛失・誤共有・不審な認証要求に気づいたら、通常の調査は中断。</strong>画面を広めず、記録を消さず、校内の緊急連絡手順で直ちに報告します。情報がそろうまで待ちません。</p>
+<ol class="steps"><li>先生に「今、全員に何ができれば授業を続けられますか？」と聞く。提示、紙、予備機などから先生と代替案を選ぶ。</li>
+<li>いつから、どの教室で、何台中何台か。同じ教材を開けた人はいるか。本人に操作してもらい、パスワードや確認コードは聞かない。</li>
+<li>下の症状を選び、許可された範囲で条件を一つずつ比較。変更が必要なら作業権限と手順を確認。不明なら止めて<a href="#report">担当者へ</a>。</li></ol>
+<details><summary>Wi-Fiの印はあるのに教材が開かない</summary>
+<p>接続先の学校ネットワーク名（SSID）を確認。同じ端末で学校指定の別サイト、同じ教室の別端末で同じ教材を確認します。</p>
+<p>別サイトだけ開くなら教材の障害・利用権限・フィルタ表示を確認。複数台でどこも開かない場合は別教室の状況を聞き、範囲を校内担当へ。電波の印だけでは外部通信の成否は分かりません。</p>
+<p>Chromebookは許可があれば診断アプリのネットワーク結果を確認。iPadは「設定」→「Wi-Fi」の青いチェックで接続先を確認します。<a href="#sources">Google・Appleの手順</a> ／ <a href="network.html#diagnose">通信の切り分け</a></p></details>
+<details><summary>大型提示装置に映らない・音が出ない</summary>
+<p>先生と投影内容を確認し、個人情報を閉じます。「信号なし」なら入力番号と接続端子を照合。Windowsでは Windows キー＋P で表示モードを確認。壁紙だけなら拡張表示の可能性があります。</p>
+<p>映像だけ出るなら出力先と両側の音量を小音量から確認。改善しなければ許可済みの正常なケーブルだけ替え、結果と接続経路を記録。<a href="peripherals.html#cables">ケーブルの違い</a> ／ <a href="#sources">Microsoftの手順</a></p></details>
+<details><summary>ログインできない・教材が見えない</summary>
+<p>本人確認画面で止まるなら学校用のアカウントかを本人と確認。何度も再入力せず、表示文を控えます。ログイン後に特定の教材だけ拒否されるなら、先生に配付先と所属クラスの照合を依頼。独断で共有を広げません。</p>
+<p>仮想デスクトップでは、接続前・遠隔画面の表示後・校務アプリ内のどこかも記録。<a href="vdi.html#diagnose">VDIの確認順</a></p></details>
+<details id="mdm"><summary>転入生の端末だけアプリがない</summary>
+<p>MDMは端末の設定やアプリをまとめて管理する仕組みです。担当者に、台帳上の端末と利用者、管理への登録、配布対象、ライセンス、最終通信と配布結果の順で確認を依頼します。</p>
+<p>対象外なら所属や割り当て、対象内で保留なら通信や空き容量を確認。Google管理の組織部門（OU）は設定を適用する単位の一つで、授業のクラスと一致するとは限りません。管理解除、所属変更、個人アカウントでの導入は独断で行いません。<a href="account.html#platforms">管理基盤を比べる</a></p></details></section>
+<section id="months"><h2>半年の道順</h2><p>毎月、教材を読む → 架空の事例で練習 → 先輩に説明する、の順で進みます。説明に詰まったら同じ月を別の事例でもう一度。</p>
+<article><h3>1か月目｜止める場面を知る</h3><a href="account.html#role">業務範囲</a>・<a href="security.html#scene">事故対応</a>・<a href="privacy.html">個人情報</a><p>着任先で通常と緊急の連絡先、許可済みの操作を確認。端末紛失と画面不調で連絡の順を言い分けられたら次へ。</p></article>
+<article><h3>2か月目｜教室の機器をたどる</h3><a href="peripherals.html#routes">接続経路</a>・<a href="peripherals.html#sound">音声</a><p>空き教室で先生の端末から画面とスピーカーまでを指でたどり、映像だけ出るときに確認する箇所を二つ示します。</p></article>
+<article><h3>3か月目｜通信の範囲を絞る</h3><a href="network.html#foundation">接続と通信</a>・<a href="#practice">教室演習</a><p>1台だけ、教室全体、教材一つだけの三通りで、次に比べる対象とその理由を言えますか。</p></article>
+<article><h3>4か月目｜人と端末を分ける</h3><a href="account.html#operations">転入・異動</a>・<a href="#mdm">アプリ配布</a><p>転入直後の「入れない」を、本人確認・教材の利用権限・アプリ未配布に分け、それぞれ誰に何を確認するか伝えます。</p></article>
+<article><h3>5か月目｜授業を続ける方法を選ぶ</h3><a href="copyright.html">著作権</a>・<a href="policy.html">一次情報</a>・<a href="vdi.html">仮想デスクトップ</a><p>教材が開かない場面で、無断の再配布や校務データの持ち出しを避け、先生に代替案を二つ提示します。</p></article>
+<article><h3>6か月目｜初見の事例を引き継ぐ</h3><a href="diagnosis.html#sets">分野別④の最終記述に挑戦</a><p>先輩に症状を一つ変えてもらい、手順を見ずに下の5項目を口頭で説明。説明できない項目は該当月に戻ります。</p></article></section>
+<section id="practice"><h2>教室演習｜次にどうする？</h2><p>選ぶと理由が表示されます。別の選択肢も試せます。</p>
+<article><h3>① 30台中6台で教材が開きません。Wi-Fiの印は全台にあります。</h3>
+<button data-why="同じ印でも外部通信の成否は異なります。まず同じ教材と別サイトで結果を比べましょう。">電波が届いているので教材会社へ障害と伝える</button>
+<button data-ok data-why="6台で別サイトが開けば、通信全体の停止より教材への経路や権限を優先して調べます。開かなければ接続先や場所の共通点を探します。">6台で学校指定の別サイトが開くか確かめる</button><div role="status"></div></article>
+<article><h3>② 6台でも別サイトは開きます。教材には「権限がありません」。全員が今週転入しました。</h3>
+<button data-ok data-why="転入者に共通する配付漏れがないか確認できます。名簿が正しければ管理担当に利用権の割り当て確認を依頼します。">先生に配付先と転入者の所属を照合してもらう</button>
+<button data-why="認証後の権限表示です。パスワードを変えても閲覧権限は増えません。本人確認の失敗と区別しましょう。">パスワードの再発行を依頼する</button><div role="status"></div></article>
+<article><h3>③ 別の授業で、児童の画面に他学級の成績が表示されました。</h3>
+<button data-why="再現を優先すると閲覧者を増やすおそれがあります。追加の閲覧や撮影を止め、直ちに報告します。">何台に広がったか、隣の児童にも開いてもらう</button>
+<button data-ok data-why="まず表示の拡大を防ぎます。時刻と操作を記録し、ログやファイルを消さず、指定窓口の指示を待ちます。">先生に知らせて閲覧を止め、校内の緊急連絡手順に従う</button><div role="status"></div></article>
+<noscript>解答例は①別サイトで比較、②配付先を確認、③閲覧を止めて緊急報告です。</noscript></section>
+<section id="report"><h2>引き継ぎの5項目</h2>
+<p>①時刻・場所・影響台数　②確認した操作と結果　③まだ分からないこと　④授業を続ける方法　⑤誰に何を依頼するか</p>
+<article><h3>先生と確認して、校内の管理担当に伝える例</h3>
+<p>「9時10分、東校舎の教室で30台中6台が教材を開けません。6台とも別サイトは開き、教材だけ権限エラーです。転入者の所属は先生と確認済みで、利用権の有無は未確認です。今は先生の見本提示で進めています。6台の利用者への教材ライセンス割り当てをご確認ください」</p></article>
+<p>実際の連絡は学校指定の経路で、必要最小限の情報だけを伝えます。復旧後は本人が同じ操作を完了できるか確かめ、先生に結果を伝えて記録します。</p></section>
+<section id="sources"><h2>公式資料と学校での使い方</h2>
+<p>2026年12月31日確認。端末の表示と確認操作の参考資料です。演習・学習順・連絡例はICT RADARの教材案です。管理端末のリセットや機器の再起動は、学校の許可と手順を確認してください。</p>
+<ul><li><a href="https://support.microsoft.com/ja-jp/windows/hardware/display-graphics/troubleshoot-external-monitor-connections-in-windows">Microsoft｜Windowsの外部モニター接続</a>（表示モード）</li>
+<li><a href="https://support.google.com/chromebook/answer/6318213?hl=ja">Google｜Chromebookの接続問題</a>（診断アプリ）</li>
+<li><a href="https://support.apple.com/ja-jp/111786">Apple｜iPadのWi-Fi接続</a>（接続先の表示）</li></ul></section>
+<a href="#now">初動に戻る ↑</a>　<a href="sitemap.html">教材一覧へ</a>
+</main><script src="site-nav.js"></script>
+<script>
+for(const item of document.querySelectorAll('#practice article')){
+ const choices=item.querySelectorAll('button');
+ for(const choice of choices) choice.onclick=()=>{
+   for(const b of choices)b.setAttribute('aria-pressed',String(b===choice));
+   item.querySelector('[role=status]').textContent=('ok' in choice.dataset?'適切です。':'もう一度考えましょう。')+choice.dataset.why;
+ };
+}
+</script></body></html>

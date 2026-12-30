@@ -12,7 +12,7 @@ async function loadData(){
 function sameSet(a,b){return a.length===b.length&&[...a].sort().every((v,i)=>v===[...b].sort()[i])}
 function statusFor(q,a){if(!q.auto_score)return "SELF"; const ok=sameSet(a.selected||[],q.correct); if(ok)return a.confidence==="sure"?"SOLID":"FUZZY"; return a.confidence==="sure"?"MISCONCEPTION":"GAP"}
 function start(which){
- mode=which; active=which==="b"?bAll.slice():QUICK_IDS.map(id=>all.find(q=>q.id===id));
+ mode=which; active=typeof which==="number"?all.filter(q=>q.set===which):which==="b"?bAll.slice():QUICK_IDS.map(id=>all.find(q=>q.id===id));
  answers={};idx=0; $("#diagnosisStart").hidden=true;$("#diagnosisResult").hidden=true;$("#diagnosisRun").hidden=false;renderQuestion();window.scrollTo({top:$("#diagnosisRun").offsetTop-80,behavior:"smooth"});
 }
 function renderQuestion(){
@@ -21,7 +21,7 @@ function renderQuestion(){
  $("#diagProgressText").textContent=(idx+1)+" / "+active.length+"　"+q.domain+"　｜　"+q.cognition+(q.knowledge_type?"　｜　"+q.knowledge_type:"");
  $("#diagProgressBar").style.width=((idx+1)/active.length*100)+"%";
  const multi=q.form.includes("複数"), written=!q.options.length;
- let body='<article class="diag-question"><div class="diag-qmeta"><span>Q'+q.number+'</span><span>'+esc(q.form)+'</span></div><h3>'+esc(q.title)+'</h3><p class="diag-prompt">'+esc(q.prompt).replace(/\n/g,"<br>")+'</p>';
+ let body='<article class="diag-question" tabindex="-1"><div class="diag-qmeta"><span>Q'+q.number+'</span><span>'+esc(q.form)+'</span></div><h3>'+esc(q.title)+'</h3><p class="diag-prompt">'+esc(q.prompt).replace(/\n/g,"<br>")+'</p>';
  if(written){
    body+='<label class="diag-written"><span>あなたの考え</span><textarea id="writtenAnswer" rows="10" placeholder="5つの観点について、自分の言葉で整理してください。">'+esc(a.note)+'</textarea></label>';
  }else{
@@ -30,6 +30,7 @@ function renderQuestion(){
  }
  body+='<fieldset class="confidence"><legend>この回答への確信度</legend><label><input type="radio" name="confidence" value="sure" '+(a.confidence==="sure"?"checked":"")+'>確信している</label><label><input type="radio" name="confidence" value="unsure" '+(a.confidence==="unsure"?"checked":"")+'>迷いがある</label><label><input type="radio" name="confidence" value="guess" '+(a.confidence==="guess"?"checked":"")+'>勘・ほぼ分からない</label></fieldset><p id="diagError" class="diag-error" hidden></p><div class="diag-nav">'+(idx?'<button id="prevQ" class="button" type="button">← 前へ</button>':'<span></span>')+'<button id="nextQ" class="button primary" type="button">'+(idx===active.length-1?"診断結果を見る":"次へ →")+'</button></div></article>';
  $("#diagnosisQuestion").innerHTML=body;
+ $(".diag-question").focus({preventScroll:true});
  $("#prevQ")?.addEventListener("click",()=>{saveCurrent(false);idx--;renderQuestion()});
  $("#nextQ").addEventListener("click",next);
 }
@@ -42,7 +43,7 @@ function saveCurrent(validate=true){
  }
  answers[q.id]={selected,confidence:conf,note};return true;
 }
-function showErr(s){const e=$("#diagError");e.textContent=s;e.hidden=false}
+function showErr(s){const e=$("#diagError");e.setAttribute("role","alert");e.textContent=s;e.hidden=false}
 function next(){if(!saveCurrent(true))return;if(idx<active.length-1){idx++;renderQuestion();window.scrollTo({top:$("#diagnosisRun").offsetTop-70,behavior:"smooth"})}else showResult()}
 function confidenceLabel(v){return ({sure:"確信している",unsure:"迷いがある",guess:"勘・ほぼ分からない"}[v]||"未回答")}
 function choiceText(q,values){
@@ -64,6 +65,8 @@ function sourceLink(q){
 }
 function learningLink(q){
  const d=q.domain||"";
+ if(/HDMI|ハウリング|映像障害|ワイヤレス表示|USB Type-C/.test(q.title))return '<a href="peripherals.html#diagnose">外部機器の切り分けへ →</a>';
+ if(/MDM|HANDOFF/.test(q.title))return '<a href="first.html#now">初動と引き継ぎへ →</a>';
  if(/DHCP|DNS|ネットワーク|Ethernet|PoE/.test(d))return '<a href="network.html">ネットワークの基礎を学ぶ →</a>';
  if(/セキュリティ|ID・アクセス|認証・サービス/.test(d))return '<a href="security.html">セキュリティの基礎を学ぶ →</a>';
  if(/個人情報|データガバナンス/.test(d))return '<a href="privacy.html">個人情報・教育データを学ぶ →</a>';
@@ -84,12 +87,15 @@ function showResult(){
  html+='<div class="review-list all-answers">'+rows.map(x=>'<details class="review-item '+x.status.toLowerCase()+'" '+(x.status==="MISCONCEPTION"?'open':'')+'><summary><b>'+x.status+'</b><span>Q'+x.q.number+' '+esc(x.q.title)+'</span><em>'+esc(confidenceLabel(x.a.confidence))+'</em></summary><div>'+answerCompare(x)+'<p class="result-meaning"><strong>判定：</strong>'+esc(({SOLID:"正解 × 確信。定着している可能性が高い状態です。",FUZZY:"正解ですが、迷い・勘がありました。曖昧な理解を確認します。",GAP:"不正解で、迷い・勘がありました。まだ形成されていない知識を確認します。",MISCONCEPTION:"不正解でしたが確信がありました。誤概念の可能性を優先して確認します。"}[x.status]))+'</p><p>'+esc(x.q.key_explanation)+'</p><p class="school-link">'+esc(x.q.school_connection)+'</p>'+sourceLink(x.q)+learningLink(x.q)+'</div></details>').join("")+'</div>';
  if(review.length)html+='<p class="review-priority"><b>見直しの優先：</b> MISCONCEPTION → FUZZY / GAP の順に確認すると、自信を持っていた誤解と曖昧な知識を見つけやすくなります。</p>';
  const q48=active.find(q=>q.id==="A48");
- if(q48&&answers.A48){html+='<div class="rubric-box"><p class="eyebrow">Q48 SELF REVIEW</p><h3>総合記述の自己確認</h3><p>Q48は自動採点しません。自分の記述と観点例を照らし合わせてください。</p><pre>'+esc(q48.rubric)+'</pre></div>'}
+ if(q48&&answers.A48){html+='<div class="rubric-box"><p class="eyebrow">Q48 SELF REVIEW</p><h3>総合記述の自己確認</h3><p>Q48は自動採点しません。自分の記述と観点例を照らし合わせてください。</p><h4>あなたの記述</h4><pre style="white-space:pre-wrap;overflow-wrap:anywhere">'+esc(answers.A48.note)+'</pre><h4>観点例</h4><pre style="white-space:pre-wrap;overflow-wrap:anywhere">'+esc(q48.rubric)+'</pre></div>'}
  $("#resultReview").innerHTML=html;window.scrollTo({top:$("#diagnosisResult").offsetTop-70,behavior:"smooth"});
 }
+const starts=document.querySelectorAll("#startQuick,#startB,[data-set]");
+starts.forEach(b=>b.disabled=true);
+document.querySelectorAll("[data-set]").forEach(b=>b.onclick=()=>start(Number(b.dataset.set)));
 $("#startQuick").addEventListener("click",()=>start("quick"));
 $("#startB").addEventListener("click",()=>start("b"));
 $("#quitDiagnosis").addEventListener("click",()=>{$("#diagnosisRun").hidden=true;$("#diagnosisStart").hidden=false});
 $("#retryDiagnosis").addEventListener("click",()=>start(mode));
 $("#printDiagnosis").addEventListener("click",()=>window.print());
-loadData().catch(()=>{$("#diagnosisStart").innerHTML='<p>診断データを読み込めませんでした。少し時間をおいて再読み込みしてください。</p>'});
+loadData().then(()=>starts.forEach(b=>b.disabled=false)).catch(()=>{$("#diagnosisStart").innerHTML='<p>診断データを読み込めませんでした。少し時間をおいて再読み込みしてください。</p>'});

@@ -49,7 +49,7 @@
         {"title": "場面から探す", "url": "index.html#scene", "status": "published"},
         {"title": "ネットワークの切り分け", "url": "network.html#diagnose", "status": "published"},
         {"title": "外部機器の切り分け", "url": "peripherals.html#diagnose", "status": "published"},
-        {"title": "トラブル対応シミュレーター", "status": "planned"},
+        {"title": "トラブル対応演習", "url": "first.html#practice", "status": "published"},
         {"title": "ICT支援員の業務範囲と判断基準", "status": "planned"},
         {"title": "生成AIサービスの利用前確認", "status": "planned"}
       ]
@@ -71,6 +71,7 @@
       "ja": "成長する",
       "description": "ICT支援員の専門性、研修、実務能力を積み上げる",
       "items": [
+        {"title": "初めての半年", "url": "first.html#months", "status": "published"},
         {"title": "ICT支援員のキャリアマップ", "status": "planned"},
         {"title": "アカウント・端末管理者スキル", "status": "planned"}
       ]
