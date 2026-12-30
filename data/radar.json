@@ -1,11 +1,24 @@
 {
-  "generated_at": "2026-12-30T06:24:47.580415+00:00",
+  "generated_at": "2026-12-30T19:30:46.615788+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "【年末年始まとめ読み】2026年振り返り…デジタル教科書制度化と校務DX",
+      "url": "https://reseed.resemom.jp/article/2026/12/30/14907.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-30T07:15:03+00:00",
+      "keywords": [
+        "校務",
+        "DX",
+        "デジタル教科書"
+      ],
+      "status": "auto"
+    },
     {
       "title": "【年末年始まとめ読み】2026年の「大学DX」を振り返る…AI前提の基盤づくりへ",
       "url": "https://reseed.resemom.jp/article/2026/12/30/14906.html",
@@ -263,17 +276,6 @@
       "published": "2026-12-28T01:03:21+00:00",
       "keywords": [
         "学習指導要領"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "東京都、都立学校の小テストでCBT活用を推進、定期考査や入試の実施も検討",
-      "url": "https://edu.watch.impress.co.jp/docs/news/2168363.html",
-      "source": "こどもとIT",
-      "source_id": "kodomo-it",
-      "published": "2026-12-28T01:00:00+00:00",
-      "keywords": [
-        "CBT"
       ],
       "status": "auto"
     }
