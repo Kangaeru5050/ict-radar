@@ -1,11 +1,22 @@
 {
-  "generated_at": "2026-12-30T19:30:46.615788+00:00",
+  "generated_at": "2026-12-31T06:20:49.977421+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "【年末年始まとめ読み】2026年の「次期学習指導要領」を振り返る…答申への1年",
+      "url": "https://reseed.resemom.jp/article/2026/12/31/14908.html",
+      "source": "ReseEd",
+      "source_id": "reseed",
+      "published": "2026-12-31T01:15:02+00:00",
+      "keywords": [
+        "学習指導要領"
+      ],
+      "status": "auto"
+    },
     {
       "title": "【年末年始まとめ読み】2026年振り返り…デジタル教科書制度化と校務DX",
       "url": "https://reseed.resemom.jp/article/2026/12/30/14907.html",
@@ -264,17 +275,6 @@
       "published": "2026-12-28T01:03:32+00:00",
       "keywords": [
         "AI",
-        "学習指導要領"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "次期学習指導要領で「総合的な探究の時間」はどう変わるのか レポート公開",
-      "url": "https://ict-enews.net/2026/12/28qareer/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-28T01:03:21+00:00",
-      "keywords": [
         "学習指導要領"
       ],
       "status": "auto"
