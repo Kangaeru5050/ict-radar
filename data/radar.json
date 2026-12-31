@@ -1,11 +1,69 @@
 {
-  "generated_at": "2026-12-31T06:20:49.977421+00:00",
+  "generated_at": "2026-12-31T19:50:11.491295+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "誰もが可能性を開花するとちぎの教育　～栃木県教育委員会　中村千浩 教育長",
+      "url": "https://www.kknews.co.jp/post_committee/270101_8i",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-31T15:00:58+00:00",
+      "keywords": [
+        "教育委員会"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "生成AI時代の創作教育～一般社団法人コンピュータソフトウェア著作権協会　久保田 裕 専務理事",
+      "url": "https://www.kknews.co.jp/post_committee/270101_4i",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-31T15:00:58+00:00",
+      "keywords": [
+        "生成AI",
+        "AI",
+        "著作権"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "AI時代の学びを支える教育環境へ～文部科学省初等中等教育参事官 (デジタル学習基盤担当)　浅原 寛子",
+      "url": "https://www.kknews.co.jp/post_committee/270101_3e",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-31T15:00:56+00:00",
+      "keywords": [
+        "AI",
+        "文部科学省"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "私立学校支援の充実に向けて～文部科学省高等教育局私学部長　森友 浩史",
+      "url": "https://www.kknews.co.jp/post_committee/270101_2e",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-31T15:00:55+00:00",
+      "keywords": [
+        "文部科学省"
+      ],
+      "status": "auto"
+    },
+    {
+      "title": "学びの｢新しい当たり前｣を信州から～長野県教育委員会　武田育夫 教育長",
+      "url": "https://www.kknews.co.jp/post_committee/270101_10a",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-31T15:00:53+00:00",
+      "keywords": [
+        "教育委員会"
+      ],
+      "status": "auto"
+    },
     {
       "title": "【年末年始まとめ読み】2026年の「次期学習指導要領」を振り返る…答申への1年",
       "url": "https://reseed.resemom.jp/article/2026/12/31/14908.html",
@@ -73,39 +131,6 @@
       "published": "2026-12-28T23:00:36+00:00",
       "keywords": [
         "DX"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "文部科学省「令和8年度サキドリフォーラム」を2/19にオンライン開催　調整授業時数制度の活用事例を共有",
-      "url": "https://www.kknews.co.jp/news/20261229o04",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-28T22:00:54+00:00",
-      "keywords": [
-        "文部科学省"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "文部科学省、「理科」「理数科」の参考資料集を公表",
-      "url": "https://www.kknews.co.jp/news/20261229o03",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-28T22:00:50+00:00",
-      "keywords": [
-        "文部科学省"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "中教審・教育振興基本計画部会、第5期教育振興基本計画の策定に向け、AI時代の学びと公教育の役割を議論",
-      "url": "https://www.kknews.co.jp/news/1229n01",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-28T22:00:11+00:00",
-      "keywords": [
-        "AI"
       ],
       "status": "auto"
     },
@@ -253,29 +278,6 @@
       "published": "2026-12-28T01:04:33+00:00",
       "keywords": [
         "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "ビズアップ総研、「探す・作る・伝える」をAIで効率化 1月のトレンドセミナー3講座",
-      "url": "https://ict-enews.net/2026/12/28bmc-net/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-28T01:04:05+00:00",
-      "keywords": [
-        "AI"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "ラーニングシステム、レゴエデュケーションCS&AIの学習指導要領対応資料を公開",
-      "url": "https://ict-enews.net/2026/12/28learningsystems/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-28T01:03:32+00:00",
-      "keywords": [
-        "AI",
-        "学習指導要領"
       ],
       "status": "auto"
     }
