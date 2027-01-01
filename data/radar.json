@@ -1,11 +1,25 @@
 {
-  "generated_at": "2026-12-31T19:50:11.491295+00:00",
+  "generated_at": "2027-01-01T06:53:52.139229+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "デジ庁・文科省共催「教育情報セキュリティ自治体向けショーケース～教育版ゼロトラストで拓く、これからの次世代校務DX～」2/19ハイブリッド開催",
+      "url": "https://www.kknews.co.jp/news/20270104o03",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2026-12-31T22:00:10+00:00",
+      "keywords": [
+        "校務",
+        "DX",
+        "文科省",
+        "セキュリティ"
+      ],
+      "status": "auto"
+    },
     {
       "title": "誰もが可能性を開花するとちぎの教育　～栃木県教育委員会　中村千浩 教育長",
       "url": "https://www.kknews.co.jp/post_committee/270101_8i",
@@ -50,17 +64,6 @@
       "published": "2026-12-31T15:00:55+00:00",
       "keywords": [
         "文部科学省"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "学びの｢新しい当たり前｣を信州から～長野県教育委員会　武田育夫 教育長",
-      "url": "https://www.kknews.co.jp/post_committee/270101_10a",
-      "source": "教育家庭新聞 KKS Web",
-      "source_id": "kknews",
-      "published": "2026-12-31T15:00:53+00:00",
-      "keywords": [
-        "教育委員会"
       ],
       "status": "auto"
     },
