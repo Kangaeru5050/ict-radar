@@ -1,11 +1,22 @@
 {
-  "generated_at": "2027-01-01T19:51:30.328029+00:00",
+  "generated_at": "2027-01-02T06:12:32.091211+00:00",
   "note": "自動収集した掲載候補です。内容・制度上の意味は未確認です。",
   "collection": {
     "successful_sources": 4,
     "failed_sources": 0
   },
   "items": [
+    {
+      "title": "【2027 新春鼎談】 教育DXは今、どこまで進んでいるのか～自治体規模に応じた環境構築・運用とは",
+      "url": "https://www.kknews.co.jp/post_ict/270101_16a",
+      "source": "教育家庭新聞 KKS Web",
+      "source_id": "kknews",
+      "published": "2027-01-02T01:00:09+00:00",
+      "keywords": [
+        "DX"
+      ],
+      "status": "auto"
+    },
     {
       "title": "デジ庁・文科省共催「教育情報セキュリティ自治体向けショーケース～教育版ゼロトラストで拓く、これからの次世代校務DX～」2/19ハイブリッド開催",
       "url": "https://www.kknews.co.jp/news/20270104o03",
@@ -270,17 +281,6 @@
       "published": "2026-12-28T01:05:04+00:00",
       "keywords": [
         "DX"
-      ],
-      "status": "auto"
-    },
-    {
-      "title": "トドオナダ、広報PR担当者向け「AI時代の広報PR戦略-戦略・スキーム編-」1月8日開催",
-      "url": "https://ict-enews.net/2026/12/28todo-o-nada/",
-      "source": "ICT教育ニュース",
-      "source_id": "ict-enews",
-      "published": "2026-12-28T01:04:33+00:00",
-      "keywords": [
-        "AI"
       ],
       "status": "auto"
     }
